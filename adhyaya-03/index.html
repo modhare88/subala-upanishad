@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 3 — The Indweller in the Cave — Subāla Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Subāla Upaniṣad Study</span><span class="bl-mr lang-mr">सुबाल उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Subāla</span><span class="bl-mr lang-mr">सुबाल</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 3 — The Indweller in the Cave</span><span class="bl-mr lang-mr">अध्याय 3 — गुहेतील अंतर्यामी</span></span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 3 — The Indweller in the Cave</span><span class="bl-mr lang-mr">अध्याय 3 — गुहेतील अंतर्यामी</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">तृतीयोऽध्यायः — गुहायाम् अन्तर्यामी</div>
+<p class="meta"><span class="bl-en lang-en">The form changes to the indweller pattern — 'earth is His body; He moves within it, and it knows Him not' — closing with the line of transmission; then the Self seated in the cave of the body, in a city like a gandharva-city · Khaṇḍas 7–8 · an editorial grouping of this library · 2 khaṇḍas</span><span class="bl-mr lang-mr">रूप अंतर्यामी-प्रकारात बदलते — 'पृथ्वी त्याचे शरीर आहे; तो तिच्या आत संचार करतो, आणि ती त्याला जाणत नाही' — आणि परंपरेच्या ओळीने संपते; मग शरीराच्या गुहेत, गंधर्वनगरीसारख्या नगरात विराजमान आत्मा · खंड 7–8 · या ग्रंथालयाची संपादकीय विभागणी · 2 खंड</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>Khaṇḍa 7 states the Upaniṣad&#x27;s most concentrated doctrine in its most concentrated form. Sentence by sentence the pattern repeats: &#x27;Earth is His body; He moves within the earth, and the earth knows Him not. The waters are His body…&#x27; — element by element, faculty by faculty, the whole world of the first two adhyāyas is re-read as the body of an indweller (antaryāmin) who is present in everything and known by nothing. The khaṇḍa&#x27;s second sentence then does something the text does nowhere else: it names the line by which this knowledge has come down — given to Apāntaratama, then Brahmā, Ghorāṅgirasa, Raikva, Rāma, and so to all beings. Khaṇḍa 8 is a single sentence, the shortest khaṇḍa in the work: the Self seated in the cave (guhā) of this body, in a dwelling the text likens to a gandharva-city — a city of apparitions, splendid and unsubstantial — continuous in theme with khaṇḍa 7&#x27;s indweller, and the still point of the whole Upaniṣad before its frame changes.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>खंड 7 उपनिषदाचा सर्वांत घन सिद्धांत त्याच्या सर्वांत घन रूपात मांडतो. वाक्यागणिक तोच प्रकार पुन्हा येतो: &#x27;पृथ्वी त्याचे शरीर आहे; तो पृथ्वीत संचार करतो, आणि पृथ्वी त्याला ओळखत नाही. जल त्याचे शरीर आहे…&#x27; — भूतागणिक, वृत्तीगणिक, पहिल्या दोन अध्यायांचे संपूर्ण विश्व, सर्वांत उपस्थित पण कोणालाही न कळणाऱ्या अंतर्यामीचे शरीर म्हणून पुन्हा वाचले जाते. मग खंडाचे दुसरे वाक्य ग्रंथात इतरत्र कुठेही न घडणारे करते: हे ज्ञान ज्या परंपरेने खाली आले तिची नावे ते देते — अपांतरतमाला दिलेले, मग ब्रह्मा, घोरांगिरस, रैक्व, राम, आणि अशा प्रकारे सर्व भूतांना. खंड 8 एकच वाक्य आहे, ग्रंथातील सर्वांत लहान खंड: या शरीराच्या गुहेत बसलेला आत्मा, ग्रंथ ज्याला गंधर्वनगरीची — भासांची, भव्य पण असार — उपमा देतो अशा वसतीत — खंड 7 च्या अंतर्यामीशी विषयनिष्ठ सातत्य असलेला, आणि चौकट बदलण्यापूर्वी संपूर्ण उपनिषदाचा स्थिर बिंदू.</p></div>
+<ul class="themes lang-en"><li>The indweller series: earth, waters and each faculty as His body — &#x27;He moves within it, and it knows Him not&#x27; (7.1)</li><li>The transmission line: to Apāntaratama, then Brahmā → Ghorāṅgirasa → Raikva → Rāma → all beings (7.2)</li><li>The Self in the cave of the body (8)</li><li>The body&#x27;s dwelling likened to a gandharva-city — splendid and unsubstantial (8)</li></ul><ul class="themes lang-mr"><li>अंतर्यामी-मालिका: पृथ्वी, जल व प्रत्येक वृत्ती त्याचे शरीर म्हणून — &#x27;तो त्यात संचार करतो, आणि ते त्याला ओळखत नाही&#x27; (7.1)</li><li>परंपरेची ओळ: अपांतरतमाला, मग ब्रह्मा → घोरांगिरस → रैक्व → राम → सर्व भुते (7.2)</li><li>शरीराच्या गुहेतील आत्मा (8)</li><li>शरीराच्या वसतीला गंधर्वनगरीची उपमा — भव्य व असार (8)</li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Form in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील गद्य</span></h2><ul><li><a href="khanda-7.html"><span class="deva">गद्य</span> &middot; Prose (gadya) &middot; 2 khaṇḍas &middot; 3 sentences</a></li></ul><p class="meta"><a href="../chandas.html"><span class="bl-en lang-en">All forms in the Subāla Upaniṣad →</span><span class="bl-mr lang-mr">सुबाल उपनिषदातील सर्व रूपे →</span></a></p></div>
+<h2><span class="bl-en lang-en">Khaṇḍas</span><span class="bl-mr lang-mr">खण्ड</span></h2>
+
+<a class="verse-link" href="khanda-7.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 7</span><span class="bl-mr lang-mr">खण्ड 7</span></span>
+  <span><span class="deva verse-first">अन्तःशरीरे निहितो गुहायामज एको नित्यो यस्य पृथिवी शरीरं यः पृथिवीमन्तरे संचरन् यं पृथिवी न वेद ॥ यस्यापः शरीरं योऽपोन्तरे संचरन्यमापो न विदुः ॥ यस्य तेजः शरीरं यस्तेजोन्तरे संचरन् यं तेजो न वेद ॥ यस्य वायुः शरीरं यो वायुमन्तरे संचरन् य वायुर्न वेद ॥ यस्याकाशः शरीरं य आकाशमन्तरे संचरन् यमाकाशो न वेद ॥ यस्य मनः शरीरं यो मनोन्तरे संचरन् यं मनो न वेद ॥ यस्य बुद्धिः शरीरं यो बुद्धिमन्तरे संचरन् यं बुद्धिर्न वेद ॥ यस्याहङ्कारः शरीरं योऽहङ्कारमन्तरे संचरन् यमहङ्कारो न वेद ॥ यस्य चित्तं शरीरं यश्चित्तमन्तरे संचरन् यं चित्तं न वेद ॥ यस्याव्यक्तं शरीरं योऽव्यक्तमन्तरे संचरन् यमव्यक्तं न वेद ॥ यस्याक्षरं शरीरं योऽक्षरमन्तरे संचरन् यमक्षरं न वेद ॥ यस्य मृत्युः शरीरं यो मृत्युमन्तरे संचरन् यं मृत्युर्न वेद ॥ स एष सर्वभूतान्तरात्मापहतपाप्मा दिव्यो देव एको नारायणः ॥ एतां विद्यामपान्तरतमाय ददावपान्तरतमो ब्रह्मणे ददौ ब्रह्मा घोराङ्गिरसे ददौ घोराङ्गिरा रैक्वाय ददौ रैक्वो रामाय ददौ रामः सर्वेभ्यो भूतेभ्यो ददावित्येवं निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनम् ॥</span><br><span class="meta">2 sentences</span></span>
+</a>
+<a class="verse-link" href="khanda-8.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 8</span><span class="bl-mr lang-mr">खण्ड 8</span></span>
+  <span><span class="deva verse-first">अन्तःशरीरे निहितो गुहायां शुद्धः सोऽयमात्मा सर्वस्य मेदोमांसक्लेदावकीर्णे शरीरमध्येऽत्यन्तोपहते चित्रभित्तिप्रतीकाशे गन्धर्वनगरोपमे कदलीगर्भवन्निःसारे जलबुद्बुदवच्चञ्चले निःसृतमात्मानमचिन्त्यरूपं दिव्यं देवमसङ्गं शुद्धं तेजस्कायमरूपं सर्वेश्वरमचिन्त्यमशरीरं निहितं गुहायाममृतं विभ्राजमानमानन्दं तं पश्यन्ति विद्वांसस्तेन लये न पश्यन्ति ॥</span><br><span class="meta">1 sentence</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-02/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous adhyāya</span><span class="bl-mr lang-mr">← मागील अध्याय</span></div><div><span class="bl-en lang-en">Adhyāya 2 — Embodiment: The Heart-Lotus, the Breaths, the Nāḍīs and the Organs</span><span class="bl-mr lang-mr">अध्याय 2 — देहधारण: हृदयकमळ, प्राण, नाड्या आणि इंद्रिये</span></div></a><a class="next" href="../adhyaya-04/index.html"><div class="lbl"><span class="bl-en lang-en">Next adhyāya →</span><span class="bl-mr lang-mr">पुढील अध्याय →</span></div><div><span class="bl-en lang-en">Adhyāya 4 — Raikva's Questions</span><span class="bl-mr lang-mr">अध्याय 4 — रैक्वाचे प्रश्न</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Subāla Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">सुबाल उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'subala-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

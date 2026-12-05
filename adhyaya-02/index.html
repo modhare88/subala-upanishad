@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 2 — Embodiment: The Heart-Lotus, the Breaths, the Nāḍīs and the Organs — Subāla Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Subāla Upaniṣad Study</span><span class="bl-mr lang-mr">सुबाल उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Subāla</span><span class="bl-mr lang-mr">सुबाल</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 2 — Embodiment: The Heart-Lotus, the Breaths, the Nāḍīs and the Organs</span><span class="bl-mr lang-mr">अध्याय 2 — देहधारण: हृदयकमळ, प्राण, नाड्या आणि इंद्रिये</span></span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 2 — Embodiment: The Heart-Lotus, the Breaths, the Nāḍīs and the Organs</span><span class="bl-mr lang-mr">अध्याय 2 — देहधारण: हृदयकमळ, प्राण, नाड्या आणि इंद्रिये</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">द्वितीयोऽध्यायः — हृदयकमलं प्राणाश्च नाड्यश्चेन्द्रियाणि च</div>
+<p class="meta"><span class="bl-en lang-en">The teaching turns from the ground of being to the body: the lotus in the midst of the heart, the ten breaths and what is seen in sleep, the 72,000 nāḍīs, the fifteen-sentence series of the organs, and every faculty with its object declared to be Nārāyaṇa · Khaṇḍas 4–6 · an editorial grouping of this library · 3 khaṇḍas</span><span class="bl-mr lang-mr">उपदेश अस्तित्वाच्या अधिष्ठानापासून शरीराकडे वळतो: हृदयमध्यातील कमळ, दहा प्राण आणि निद्रेत दिसणारे, 72,000 नाड्या, इंद्रियांची पंधरा वाक्यांची मालिका, आणि प्रत्येक शक्ती तिच्या विषयासह नारायणच असल्याची घोषणा · खंड 4–6 · या ग्रंथालयाची संपादकीय विभागणी · 3 खंड</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>With khaṇḍa 4 the text changes its apparatus. In the midst of the heart is a lotus — the dahara, the small space — and around it the whole physiology of the Upaniṣad is arranged: the ten breaths (prāṇa, apāna and the rest) and the visions proper to each, the dreams of sleep and the dreamless depth the text calls samprasāda, and the 72,000 nāḍīs that run from the heart through the body, filled, the text says, with blood of many colours. Khaṇḍa 5 is the longest in the work — fifteen sentences, one for each organ and faculty: eye, ear, nose, tongue, skin, mind, intellect, egoity, thought, speech, hands, feet, anus and genitals — each stated in the same threefold form: what it is in the person (adhyātma), what corresponds to it outside (adhibhūta), and the deity who presides (adhidaivata), all bound by the nāḍīs. Khaṇḍa 6 draws the conclusion the series has been preparing: sense by sense and faculty by faculty, &#x27;the eye and the visible are Nārāyaṇa; the ear and the audible are Nārāyaṇa&#x27; — until nothing in the embodied person is left outside the One the first adhyāya described.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>खंड 4 पासून ग्रंथाची साधनसामग्री बदलते. हृदयाच्या मध्ये एक कमल आहे — दहर, लहानशी जागा — आणि त्याभोवती उपनिषदाचे संपूर्ण शरीरशास्त्र मांडले आहे: दहा प्राण (प्राण, अपान वगैरे) व प्रत्येकाला उचित दर्शने, झोपेची स्वप्ने व ग्रंथ &#x27;संप्रसाद&#x27; म्हणतो ती स्वप्नहीन खोली, आणि हृदयातून शरीरभर धावणाऱ्या 72,000 नाड्या, अनेक रंगांच्या रक्ताने भरलेल्या, असे ग्रंथ म्हणतो. खंड 5 हा ग्रंथातील सर्वांत मोठा — पंधरा वाक्ये, प्रत्येक इंद्रिय व वृत्तीसाठी एक: डोळा, कान, नाक, जीभ, त्वचा, मन, बुद्धी, अहंकार, चित्त, वाणी, हात, पाय, गुद व जननेंद्रिय — प्रत्येक एकाच त्रिविध रूपात मांडलेले: व्यक्तीतील त्याचे स्थान (अध्यात्म), बाहेर त्याला अनुरूप असलेले (अधिभूत), आणि अध्यक्ष देवता (अधिदैवत), सर्व नाड्यांनी बांधलेले. खंड 6 मालिका तयार करत असलेला निष्कर्ष काढतो: इंद्रियागणिक व वृत्तीगणिक, &#x27;डोळा व दृश्य नारायण आहे; कान व श्राव्य नारायण आहे&#x27; — शेवटी देहधारी पुरुषातील काहीही पहिल्या अध्यायाने वर्णिलेल्या एकाच्या बाहेर उरत नाही.</p></div>
+<ul class="themes lang-en"><li>The lotus in the midst of the heart — the dahara space where the Self is to be found (4)</li><li>The ten breaths and their visions; sleep, dream and the dreamless samprasāda (4)</li><li>The 72,000 nāḍīs running from the heart, filled with blood of many colours (4)</li><li>The organ series: fifteen sentences of adhyātma, adhibhūta and adhidaivata correspondences (5)</li><li>Every faculty and its object is Nārāyaṇa — the seer and the seen, the hearer and the heard (6)</li></ul><ul class="themes lang-mr"><li>हृदयाच्या मधील कमल — आत्मा सापडतो ती दहर जागा (4)</li><li>दहा प्राण व त्यांची दर्शने; झोप, स्वप्न व स्वप्नहीन संप्रसाद (4)</li><li>हृदयातून धावणाऱ्या 72,000 नाड्या, अनेक रंगांच्या रक्ताने भरलेल्या (4)</li><li>इंद्रिय-मालिका: अध्यात्म, अधिभूत व अधिदैवत अनुरूपतांची पंधरा वाक्ये (5)</li><li>प्रत्येक वृत्ती व तिचा विषय नारायण आहे — द्रष्टा व दृश्य, श्रोता व श्राव्य (6)</li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Form in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील गद्य</span></h2><ul><li><a href="khanda-4.html"><span class="deva">गद्य</span> &middot; Prose (gadya) &middot; 3 khaṇḍas &middot; 26 sentences</a></li></ul><p class="meta"><a href="../chandas.html"><span class="bl-en lang-en">All forms in the Subāla Upaniṣad →</span><span class="bl-mr lang-mr">सुबाल उपनिषदातील सर्व रूपे →</span></a></p></div>
+<h2><span class="bl-en lang-en">Khaṇḍas</span><span class="bl-mr lang-mr">खण्ड</span></h2>
+
+<a class="verse-link" href="khanda-4.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 4</span><span class="bl-mr lang-mr">खण्ड 4</span></span>
+  <span><span class="deva verse-first">हृदयस्य मध्ये लोहितं मांसपिण्डं यस्मिंस्तद्दहरं पुण्डरीकं कुमुदमिवानेकधा विकसितं हृदयस्य दश छिद्राणि भवन्ति येषु प्राणाः प्रतिष्ठिताः स यदा प्राणेन सह संयुज्यते तदा पश्यति नद्यो नगराणि बहूनि विविधानि च यदा व्यानेन सह संयुज्यते तदा पश्यति देवांश्च ऋषींश्च यदापानेन सह संयुज्यते तदा पश्यति यक्षराक्षसगन्धर्वान्यदा उदानेन सह संयुज्यते तदा पश्यति देवलोकान्देवान्स्कन्दं जयन्तं चेति यदा समानेन सह संयुज्यते तदा पश्यति देवलोकान्धनानि च यदा वैरम्भेण सह संयुज्यते तदा पश्यति दृष्टं च श्रुतं च भुक्तं चाभुक्तं च सच्चासच्च सर्वं पश्यति अथेमा दश दश नाड्यो भवन्ति तासामेकैकस्या द्वासप्ततिर्द्वासप्ततिः शाखा नाडीसहस्राणि भवन्ति यस्मिन्नयमात्मा स्वपिति शब्दानां च करोत्यथ यद्द्वितीये सङ्कोशे स्वपिति तदेमं च लोकं परं च लोकं पश्यति सर्वाञ्छब्दान्विजानाति स सम्प्रसाद इत्याचक्षते प्राणः शरीरं परिरक्षति हरितस्य नीलस्य पीतस्य लोहितस्य श्वेतस्य नाड्यो रुधिरस्य पूर्णा अथात्रैतद्दहरं पुण्डरीकं कुमुदमिवानेकधा विकसितं यथा केशः सहस्रधा भिन्नस्तथा हिता नाम नाड्यो भवन्ति हृद्याकाशे परे कोशे दिव्योऽयमात्मा स्वपिति यत्र सुप्तो न कञ्चन कामं कामयते न कञ्चन स्वप्नं पश्यति न तत्र देवा न देवलोका यज्ञा न यज्ञा वा न माता न पिता न बन्धुर्न बान्धवो न स्तेनो न ब्रह्महा तेजस्कायममृतं सलिल एवेदं सलिलं वनं भूयस्तेनैव मार्गेण जाग्राय धावति सम्राडिति होवाच ॥</span><br><span class="meta">4 sentences</span></span>
+</a>
+<a class="verse-link" href="khanda-5.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 5</span><span class="bl-mr lang-mr">खण्ड 5</span></span>
+  <span><span class="deva verse-first">स्थानानि स्थानिभ्यो यच्छति नाडी तेषां निबन्धनं चक्षुरध्यात्मं द्रष्टव्यमधिभूतमादित्यस्तत्राधिदैवतं नाडी तेषां निबन्धनं यश्चक्षुषि यो द्रष्टव्ये य आदित्ये यो नाड्यां यः प्राणे यो विज्ञाने य आनन्दे यो हृद्याकाशे य एतस्मिन्सर्वस्मिन्नन्तरे संचरति सोऽयमात्मा तमात्मानमुपासीताजरममृतमभयमशोकमनन्तम् ॥ श्रोत्रमध्यात्मं श्रोतव्यमधिभूतं दिशस्तत्राधिदैवतं नाडी तेषां निबन्धनं यः श्रोत्रे यः श्रोतव्ये यो दिक्षु यो नाड्यां यः प्राणे यो विज्ञाने य आनन्दे यो हृद्याकाशे य एतस्मिन्सर्वस्मिन्नन्तरे संचरति सोऽयमात्मा तमात्मानमुपासीताजरममृतमभयमशोकमनन्तम् ॥ नासाध्यात्मं घ्रातव्यमधिभूतं पृथिवी तत्राधिदैवतं नाडी तेषां निबन्धनं यो नासायां यो घ्रातव्ये यः पृथिव्यां यो नाड्यां यः प्राणे यो विज्ञाने य आनन्दे यो हृद्याकाशे य एतस्मिन्सर्वस्मिन्नन्तरे संचरति सोऽयमात्मा तमात्मानमुपासीताजरममृतमभयमशोकमनन्तम् ॥ जिह्वाध्यात्मं रसयितव्यमधिभूतं वरुणस्तत्राधिदैवतं नाडी तेषां निबन्धनं यो जिह्वायां रसयितव्ये यो वरुणे यो नाड्यां यः प्राणे यो विज्ञाने य आनन्दे यो हृद्याकाशे य एतस्मिन्सर्वस्मिन्नन्तरे संचरति सोऽयमात्मा तमात्मानमुपासीताजरमममृतमभयमशोकमनन्तम् ॥ त्वगध्यात्मं स्पर्शयितव्यमधिभूतं वायुस्तत्राधिदैवतं नाडी तेषां निबन्धनं यस्त्वचि यः स्पर्शयितव्ये यो वायौ यो नाड्यां यः प्राणे यो विज्ञाने य आनन्दे यो हृद्याकाशे य एतस्मिन्सर्वस्मिन्नन्तरे संचरति सोऽयमात्मा तमात्मानमुपासीताजरममृतमभयमशोकमनन्तम् ॥ मनोऽध्यात्मं मन्तव्यमधिभूतं चन्द्रस्तत्राधिदैवतं नाडी तेषां निबन्धनं यो मनसि यो मन्तव्ये यश्चन्द्रे यो नाड्यां यः प्राणे यो विज्ञाने य आनन्दे यो हृद्याकाशे य एतस्मिन्सर्वस्मिन्नन्तरे संचरति सोऽयमात्मा तमात्मानमुपासीताजरममृतमभयमशोकमनन्तम् ॥ बुद्धिरध्यात्मं बोद्धव्यमधिभूतं ब्रह्मा तत्राधिदैवतं नाडी तेषां निबन्धनं यो बुद्धौ यो बोद्धव्ये यो ब्रह्मणि यो नाड्यां यः प्राणे यो विज्ञाने य आनन्दे यो हृद्याकाशे य एतस्मिन्सर्वस्मिन्नन्तरे संचरति सोऽयमात्मा तमात्मानमुपासीताजरममृतमभयमशोकमनन्तम् ॥ अहङ्कारोऽध्यात्ममहंकर्तव्यमधिभूतं रुद्रस्तत्राधिदैवतं नाडी तेषां निबन्धनं योऽहङ्कारे योऽहंकर्तव्ये यो रुद्रे यो नाड्यां यः प्राणे यो विज्ञाने य आनन्दे यो हृद्याकाशे य एतस्मिन्सर्वस्मिन्नन्तरे संचरति सोऽयमात्मा तमात्मानमुपासीताजरममृतमभयमशोकमनन्तम् ॥ चित्तमध्यात्मं चेतयितव्यमधिभूतं क्षेत्रज्ञस्तत्राधिदैवतं नाडी तेषां निबन्धनं यश्चित्ते यश्चेतयितव्ये यः क्षेत्रज्ञे यो नाड्यां यः प्राणे यो विज्ञाने य आनन्दे यो हृद्याकाशे य एतस्मिन्सर्वस्मिन्नन्तरे संचरति सोऽयमात्मा तमात्मानमुपासीताजरममृतमभयमशोकमनन्तम् ॥ वागध्यात्मं वक्तव्यमधिभूतमग्निस्तत्राधिदैवतं नाडी तेषां निबन्धनं यो वाचि यो वक्तव्ये योऽग्नौ यो नाड्यां यः प्राणे यो विज्ञाने य आनन्दे यो हृद्याकाशे य एतस्मिन्सर्वस्मिन्नन्तरे संचरति सोऽयमात्मा तमात्मानमुपासीताजरममृतमभयमशोकमनन्तम् ॥ हस्तावध्यात्ममादातव्यमधिभूतमिन्द्रस्तत्राधिदैवतं नाडी तेषां निबन्धनं यो हस्ते य आदातव्ये य इन्द्रे यो नाड्यां यः प्राणे यो विज्ञाने य आनन्दे यो हृद्याकाशे य एतस्मिन्सर्वस्मिन्नन्तरे संचरति सोऽयमात्मा तमात्मानमुपासीताजरममृतमभयमशोकमनन्तम् ॥ पादावध्यात्मं गन्तव्यमधिभूतं विष्णुस्तत्राधिदैवतं नाडी तेषां निबन्धनं यः पादे यो गन्तव्ये यो विष्णौ यो नाड्यां यः प्राणे यो विज्ञाने य आनन्दे यो हृद्याकाशे य एतस्मिन्सर्वस्मिन्नन्तरे संचरति सोऽयमात्मा तमात्मानमुपासीताजरममृतमभयमशोकमनन्तम् ॥ पायुरध्यात्मं विसर्जयितव्यमधिभूतं मृत्युस्तत्राधिदैवतं नाडी तेषां निबन्धनं यः पायौ यो विसर्जयितव्ये यो मृत्यौ यो नाड्यां यः प्राणे यो विज्ञाने य आनन्दे यो हृद्याकाशे य एतस्मिन्सर्वस्मिन्नन्तरे संचरति सोऽयमात्मा तमात्मानमुपासीताजरममृतमभयमशोकमनन्तम् ॥ उपस्थोऽध्यात्ममानन्दयितव्यमधिभूतं प्रजापतिस्तत्राधिदैवतं नाडी तेषां निबन्धनं य उपस्थे य आनन्दयितव्ये यः प्रजापतौ यो नाड्यां यः प्राणे यो विज्ञाने य आनन्दे यो हृद्याकाशे य एतस्मिन्सर्वस्मिन्नन्तरे संचरति सोऽयमात्मा तमात्मानमुपसीताजरममृतमभयमशोकमनन्तम् ॥ एष सर्वज्ञ एष सर्वेश्वर एष सर्वाधिपतिरेषोऽन्तर्याम्येष योनिः सर्वस्य सर्वसौख्येरुपास्यमानो न च सर्वसौख्यान्युपास्यति वेदशास्त्रैरुपास्यमानो न च वेदशास्त्राण्युपास्यति यस्यान्नमिदं सर्वे न च योऽन्नं भवत्यतः परं सर्वनयनः प्रशास्तान्नमयो भूतात्मा प्राणमय इन्द्रियात्मा मनोमयः संकल्पात्मा विज्ञानमयः कालात्मानन्दमयो लयात्मैकत्वं नास्ति द्वैतं कुतो मर्त्यं नास्त्यमृतं कुतो नान्तःप्रज्ञो न बहिःप्रज्ञो नोभयतःप्रज्ञो न प्रज्ञानघनो न प्रज्ञो नाप्रज्ञोऽपि नो विदितं वेद्यं नास्तीत्येतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनम् ॥</span><br><span class="meta">15 sentences</span></span>
+</a>
+<a class="verse-link" href="khanda-6.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 6</span><span class="bl-mr lang-mr">खण्ड 6</span></span>
+  <span><span class="deva verse-first">नैवेह किंचनाग्र आसीदमूलमनाधारमिमाः प्रजाः प्रजायन्ते चक्षुश्च द्रष्टव्यं च नारायणः श्रोत्रं च श्रोतव्यं च नारायणो घ्राणं च घ्रातव्यं च नारायणो जिह्वा च रसयितव्यं च नारायणस्त्वक् च स्पर्शयितव्यं च नारायणो मनश्च मन्तव्यं च नरायणो बुद्धिश्च बोद्धव्यं च नारायणोऽहङ्कारश्चाहंकर्तव्यं च नारायणश्चित्तं च चेतयितव्यं च नारायणो वाक् च वक्तव्यं च नारायणो हस्तौ चादातव्यं च नारायणः पादौ च गन्तव्यं च नारायणः पायुश्च विसर्जयितव्यं च नारायण उपस्थश्चानन्दयितव्यं च नारायणो धाता विधाता कर्ता विकर्ता दिव्यो देव एको नारायण आदित्या रुद्रा मरुतो वसवोऽश्विनावृचो यजूंषि सामानि मन्त्रोऽग्निराज्याहुतिर्नारायण उद्भवः सम्भवो दिव्यो देव एको नारायणो माता पिता भ्राता निवासः शरणं सुहृद्गतिर्नारायणो विराजा सुदर्शनाजितासोम्यामोघाकुमारामृतासत्यामध्यमानासीराशिशुतासूरासूर्यास्वराविज्ञेयानि नाडीनामानि दिव्यानि गर्जति गायति वाति वर्षति वरुणोऽर्यमा चन्द्रमाः कला कलिर्धाता ब्रह्मा प्रजापतिर्मघवा दिवसाश्चार्धदिवसाश्च कलाः कल्पाश्चोर्ध्वं च दिशश्च सर्वं नारायणः ॥ पुरुष एवेदं सर्वं यद्भूतं यच्च भव्यम् । उतामृतत्वस्येशानो यदन्नेनतिरोहति ॥ तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः । दिवीव चक्षुराततम् ॥ तद्विप्रासो विपन्यवो जागृवांसः समिन्धते । विष्णोर्यत्परमं पदम् ॥ तदेतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनम् ॥</span><br><span class="meta">7 sentences</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-01/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous adhyāya</span><span class="bl-mr lang-mr">← मागील अध्याय</span></div><div><span class="bl-en lang-en">Adhyāya 1 — The Question, Creation and the Unborn Self</span><span class="bl-mr lang-mr">अध्याय 1 — प्रश्न, सृष्टी आणि अज आत्मा</span></div></a><a class="next" href="../adhyaya-03/index.html"><div class="lbl"><span class="bl-en lang-en">Next adhyāya →</span><span class="bl-mr lang-mr">पुढील अध्याय →</span></div><div><span class="bl-en lang-en">Adhyāya 3 — The Indweller in the Cave</span><span class="bl-mr lang-mr">अध्याय 3 — गुहेतील अंतर्यामी</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Subāla Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">सुबाल उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'subala-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

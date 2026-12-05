@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Khaṇḍa 14 — Subāla Upaniṣad: “ओं पृथिवी वान्नमापोऽन्नादा आपो वान्नं ज्योतिरन्नादं ज्योतिर्वान्नं वायुरन्नादो…” — English and Marathi translation, word-by-word analysis and commentary. Subāla Upaniṣad Study.">
+<title>Khaṇḍa 14 — Subāla Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Subāla Upaniṣad Study</span><span class="bl-mr lang-mr">सुबाल उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Subāla</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Adhyāya 5 — Practice, the Final Dissolution and the Close</span><span class="bl-mr lang-mr">अध्याय 5 — साधना, अंतिम लय आणि समारोप</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Khaṇḍa 14</span><span class="bl-mr lang-mr">खण्ड 14</span></span>
+</div>
+<h1><span class="bl-en lang-en">Khaṇḍa 14</span><span class="bl-mr lang-mr">खण्ड 14</span></h1>
+<p class="meta"><span class="bl-en lang-en">Adhyāya 5 · पञ्चमोऽध्यायः — अन्नम् आचारः अन्तिमलयश्च · Khaṇḍa 14 of 16</span><span class="bl-mr lang-mr">अध्याय 5 · पञ्चमोऽध्यायः — अन्नम् आचारः अन्तिमलयश्च · खण्ड 14 / 16</span></p>
+<div class="pillrow"><span class="chandas"><span class="lang-mr">गद्य &mdash; 1 वाक्ये</span><span class="lang-sep"> &middot; </span><span class="lang-en">Form &middot; gadya (prose) &mdash; 1 sentence</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">ओं पृथिवी वान्नमापोऽन्नादा आपो वान्नं ज्योतिरन्नादं ज्योतिर्वान्नं वायुरन्नादो वायुर्वान्नमाकाशोऽन्नाद आकाशो वान्नमिन्द्रियाण्यन्नादानीन्द्रियाणि वान्नं मनोऽन्नादं मनो वान्नं बुद्धिरन्नादा बुद्धिर्वान्नमव्यक्तमन्नदमव्यक्तं वान्नमक्षरमन्नादमक्षरं वान्नं मृत्युरन्नादो मृत्युर्वै परे देव एकीभवतीति परस्तान्न सन्नासन्न सदसदित्येतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनम् ॥</div>
+  <div class="verse-iast">oṃ pṛthivī vānnamāpo&#x27;nnādā āpo vānnaṃ jyotirannādaṃ jyotirvānnaṃ vāyurannādo vāyurvānnamākāśo&#x27;nnāda ākāśo vānnamindriyāṇyannādānīndriyāṇi vānnaṃ mano&#x27;nnādaṃ mano vānnaṃ buddhirannādā buddhirvānnamavyaktamannadamavyaktaṃ vānnamakṣaramannādamakṣaraṃ vānnaṃ mṛtyurannādo mṛtyurvai pare deva ekībhavatīti parastānna sannāsanna sadasadityetannirvāṇānuśāsanamiti vedānuśāsanamiti vedānuśāsanam ॥</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">१४.१ ओम् पृथिवी वा अन्नम् आपः अन्नादाः आपः वा अन्नम् ज्योतिः अन्नादम् ज्योतिः वा अन्नम् वायुः अन्नादः वायुः वा अन्नम् आकाशः अन्नादः आकाशः वा अन्नम् इन्द्रियाणि अन्नादानि इन्द्रियाणि वा अन्नम् मनः अन्नादम् मनः वा अन्नम् बुद्धिः अन्नादा बुद्धिः वा अन्नम् अव्यक्तम् अन्नदम् अव्यक्तम् वा अन्नम् अक्षरम् अन्नादम् अक्षरम् वा अन्नम् मृत्युः अन्नादः मृत्युः वै परे देवे एकी-भवति इति परस्तात् न सत् न असत् न सत्-असत् इति एतत् निर्वाण-अनुशासनम् इति वेद-अनुशासनम् इति वेद-अनुशासनम् ॥</div><div class="vig-iast">14.1 om pṛthivī vā annam āpaḥ annādāḥ āpaḥ vā annam jyotiḥ annādam jyotiḥ vā annam vāyuḥ annādaḥ vāyuḥ vā annam ākāśaḥ annādaḥ ākāśaḥ vā annam indriyāṇi annādāni indriyāṇi vā annam manaḥ annādam manaḥ vā annam buddhiḥ annādā buddhiḥ vā annam avyaktam annadam avyaktam vā annam akṣaram annādam akṣaram vā annam mṛtyuḥ annādaḥ mṛtyuḥ vai pare deve ekī-bhavati iti parastāt na sat na asat na sat-asat iti etat nirvāṇa-anuśāsanam iti veda-anuśāsanam iti veda-anuśāsanam ॥</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">ओम् पृथिवी वा अन्नम्, आपः अन्नादाः । आपः वा अन्नम्, ज्योतिः अन्नादम् । ज्योतिः वा अन्नम्, वायुः अन्नादः । वायुः वा अन्नम्, आकाशः अन्नादः । आकाशः वा अन्नम्, इन्द्रियाणि अन्नादानि । इन्द्रियाणि वा अन्नम्, मनः अन्नादम् । मनः वा अन्नम्, बुद्धिः अन्नादा । बुद्धिः वा अन्नम्, अव्यक्तम् अन्नदम् । अव्यक्तम् वा अन्नम्, अक्षरम् अन्नादम् । अक्षरम् वा अन्नम्, मृत्युः अन्नादः । मृत्युः वै परे देवे एकी-भवति इति । परस्तात् न सत् न असत् न सत्-असत् । एतत् निर्वाण-अनुशासनम् इति, वेद-अनुशासनम् इति, वेद-अनुशासनम् ।</div><div class="vig-iast">om pṛthivī vā annam, āpaḥ annādāḥ | āpaḥ vā annam, jyotiḥ annādam | jyotiḥ vā annam, vāyuḥ annādaḥ | vāyuḥ vā annam, ākāśaḥ annādaḥ | ākāśaḥ vā annam, indriyāṇi annādāni | indriyāṇi vā annam, manaḥ annādam | manaḥ vā annam, buddhiḥ annādā | buddhiḥ vā annam, avyaktam annadam | avyaktam vā annam, akṣaram annādam | akṣaram vā annam, mṛtyuḥ annādaḥ | mṛtyuḥ vai pare deve ekī-bhavati iti | parastāt na sat na asat na sat-asat | etat nirvāṇa-anuśāsanam iti, veda-anuśāsanam iti, veda-anuśāsanam |</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>&quot;Pṛṭhivī is the food, and āpas is the eater; āpas is the food, and jyoṭis (or fire) is the eater; jyoṭis is the food, and vāyu is the eater; vāyu is the food, and ākāś is the eater; and akāś is the food and the inḍriyas (organs) are the eaters; inḍriyas are the food and manas is the eater; manas is the food, and buḍḍhi is the eater; buḍḍhi is the food, and avyakṭa is the eater; avyakṭa is the food, and akshara is the eater; akshara is the food, and mṛṭyu is the eater; and mṛṭyu becomes one with the Supreme. Beyond Him, there is neither Saṭ nor asaṭ, nor Saṭ-asaṭ. Thus is the exposition of Nirvāṇa, and thus is the exposition of the Veḍas; yea, thus is the exposition of the Veḍas.&quot;</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ॐ — पृथ्वी अन्न आहे, आप अन्नाद आहे; आप अन्न आहे, ज्योती अन्नाद आहे; ज्योती अन्न आहे, वायू अन्नाद आहे; वायू अन्न आहे, आकाश अन्नाद आहे; आकाश अन्न आहे, इंद्रिये अन्नाद आहेत; इंद्रिये अन्न आहेत, मन अन्नाद आहे; मन अन्न आहे, बुद्धी अन्नाद आहे; बुद्धी अन्न आहे, अव्यक्त अन्नाद आहे; अव्यक्त अन्न आहे, अक्षर अन्नाद आहे; अक्षर अन्न आहे, मृत्यू अन्नाद आहे; मृत्यू परम देवात एक होतो. त्यापलीकडे ना सत्, ना असत्, ना सदसत्. हे निर्वाणाचे अनुशासन आहे; हे वेदांचे अनुशासन आहे; हे वेदांचे अनुशासन आहे.</p></div></div>
+</div>
+
+<h2>उपनिषद्ब्रह्मयोगिव्याख्या &middot; Upaniṣadbrahmayogin's Vyākhyā</h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the commentary in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत भाष्य</span></div>
+  <div class="deva"><p>चतुर्दशः खण्डः
+अष्टमानुशासनम्—सर्वास्वधिष्ठानं ब्रह्म
+सर्वाधिष्ठानं ब्रह्म—
+ॐ पृथिवी वा अन्नमापोऽन्नादाः आपो वा अन्नं ज्योतिरन्नादं ज्योतिर्वा अन्नमाकाशोऽन्नाद आकाशो वा अन्नं वायुरन्नादो वायुर्वा अन्नं मनोऽन्नादं मनो वा अन्नमिन्द्रियाण्यन्नादानीन्द्रियाणि वा अन्नं बुद्धिरन्नादा बुद्धिर्वा अन्नमव्यक्तमन्नादमव्यक्तं वा अन्नमक्षरमन्नादमक्षरं वा अन्नं मृत्युर्न्नादो मृत्युर्वै परे देवे एकीभवति परस्तान्न सन्नासन्न सदसदित्येतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनम् ॥ १ ॥
+ब्रह्मयाथात्म्यप्रकटनायेदमष्टमानुशासनमारभ्यते—पृथिवीति । अन्नान्नादद्वारा । या पृथिवी प्रसिद्धा सैव प्रथममन्नं ग्रसनीयवस्त्विति । आपो वा अन्नं तदपेक्षया । आपोऽन्नादाः कारणत्वात् । इत्यादि समानम् । आकाशादिस्थूलभूतापेक्षया अपञ्चीकृतभूतकार्यं उत्तरोत्तरं कारणं सूक्ष्मत्वात् पूर्वपूर्वमिन्द्रियाणामिति मन्तव्यम् । परे देवे एकीभवति इत्यादि समानम् ॥ १ ॥
+इति चतुर्दशः खण्डः</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>The Fourteenth Khaṇḍa. The Eighth Instruction — Brahman, the substrate of all things. Brahman, the substrate of all — “Om. Earth, indeed, is food; the waters are the eater. The waters, indeed, are food; light is the eater. Light, indeed, is food; space is the eater. Space, indeed, is food; air is the eater. Air, indeed, is food; the mind is the eater. The mind, indeed, is food; the senses are the eaters. The senses, indeed, are food; the intellect is the eater. The intellect, indeed, is food; the Unmanifest is the eater. The Unmanifest, indeed, is food; the Imperishable is the eater. The Imperishable, indeed, is food; Death is the eater. Death, indeed, becomes one in the Supreme God. Beyond that: neither existent, nor non-existent, nor both existent and non-existent. This is the instruction of nirvāṇa, the instruction of the Veda, the instruction of the Veda. (1)” This eighth instruction is begun, by way of food and eater, in order to reveal the true nature of Brahman — [beginning with the word] “earth”. The earth that is well known — that itself is first the food, the thing to be swallowed. The waters, indeed, are food in relation to it. The waters are the eater, because they are the cause. And so on — the same. In relation to the gross elements beginning with space, the product of the unquintuplicated elements — each succeeding [member], because of its subtlety, is the cause of each preceding one — so it is to be understood in the case of the senses as well. “Becomes one in the Supreme God” and so on — the same [as before]. (1) Here ends the Fourteenth Khaṇḍa.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चौदावा खण्ड. आठवे अनुशासन — सर्वांचा अधिष्ठान असलेले ब्रह्म. सर्वांचे अधिष्ठान ब्रह्म — “ॐ. पृथ्वी खरोखर अन्न आहे; आप हे अन्नाद आहेत. आप खरोखर अन्न आहे; ज्योती अन्नाद आहे. ज्योती खरोखर अन्न आहे; आकाश अन्नाद आहे. आकाश खरोखर अन्न आहे; वायू अन्नाद आहे. वायू खरोखर अन्न आहे; मन अन्नाद आहे. मन खरोखर अन्न आहे; इंद्रिये अन्नाद आहेत. इंद्रिये खरोखर अन्न आहेत; बुद्धी अन्नाद आहे. बुद्धी खरोखर अन्न आहे; अव्यक्त अन्नाद आहे. अव्यक्त खरोखर अन्न आहे; अक्षर अन्नाद आहे. अक्षर खरोखर अन्न आहे; मृत्यू अन्नाद आहे. मृत्यू खरोखर परम देवात एकरूप होतो. त्याच्या पलीकडे: ना सत्, ना असत्, ना सदसत्. हेच निर्वाणाचे अनुशासन, वेदाचे अनुशासन, वेदाचे अनुशासन. (1)” हे आठवे अनुशासन, अन्न व अन्नाद यांच्याद्वारे, ब्रह्माच्या यथार्थ स्वरूपाचे प्रकटन करण्यासाठी आरंभिले आहे — “पृथ्वी” [या शब्दाने]. जी पृथ्वी प्रसिद्ध आहे — तीच प्रथम अन्न आहे, गिळावयाची वस्तू. आप खरोखर तिच्या अपेक्षेने अन्न आहे. आप अन्नाद आहे, कारण ते कारण आहे. इत्यादी — तसेच. आकाशापासून सुरू होणाऱ्या स्थूल भूतांच्या अपेक्षेने, अपंचीकृत भूतांचे कार्य — प्रत्येक पुढचे [तत्त्व], आपल्या सूक्ष्मतेमुळे, प्रत्येक आधीच्याचे कारण आहे — असे इंद्रियांच्या बाबतीतही समजावे. “परम देवात एकरूप होतो” इत्यादी — तसेच [आधीप्रमाणे]. (1) इथे चौदावा खण्ड संपतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ओम्</span>
+    <span class="word-iast">om</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable, sacred syllable</span><span class="bl-mr lang-mr">अव्यय, पवित्र अक्षर</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: ओं</span><span class="bl-mr lang-mr">या खण्डात: ओं</span></div>
+  <p class="word-meaning lang-en">Om, the sacred syllable</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ॐ, पवित्र प्रणव</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पृथिवी</span>
+    <span class="word-iast">pṛthivī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. f.</span><span class="bl-mr lang-mr">प्रथमा एकवचन स्त्रीलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: पृथिवी</span><span class="bl-mr lang-mr">या खण्डात: पृथिवी</span></div>
+  <p class="word-meaning lang-en">earth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पृथ्वी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वा</span>
+    <span class="word-iast">vā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: वान्नमापोऽन्नादा</span><span class="bl-mr lang-mr">या खण्डात: वान्नमापोऽन्नादा</span></div>
+  <p class="word-meaning lang-en">verily, indeed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर, च</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्नम्</span>
+    <span class="word-iast">annam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n.</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: वान्नमापोऽन्नादा</span><span class="bl-mr lang-mr">या खण्डात: वान्नमापोऽन्नादा</span></div>
+  <p class="word-meaning lang-en">food — what is eaten, what is swallowed up into its cause</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्न — खाल्ले जाणारे, आपल्या कारणात गिळले जाणारे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आपः</span>
+    <span class="word-iast">āpaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. f.</span><span class="bl-mr lang-mr">प्रथमा अनेकवचन स्त्रीलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: वान्नमापोऽन्नादा</span><span class="bl-mr lang-mr">या खण्डात: वान्नमापोऽन्नादा</span></div>
+  <p class="word-meaning lang-en">the waters</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आप, पाणी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्नादाः</span>
+    <span class="word-iast">annādāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. f. (annāda)</span><span class="bl-mr lang-mr">प्रथमा अनेकवचन स्त्रीलिंगी (annāda)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: वान्नमापोऽन्नादा</span><span class="bl-mr lang-mr">या खण्डात: वान्नमापोऽन्नादा</span></div>
+  <p class="word-meaning lang-en">eaters — the cause that swallows what precedes it</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्नाद — खाणारे, आधीच्याला गिळणारे कारण</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज्योतिः</span>
+    <span class="word-iast">jyotiḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n.</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: ज्योतिरन्नादं</span><span class="bl-mr lang-mr">या खण्डात: ज्योतिरन्नादं</span></div>
+  <p class="word-meaning lang-en">light, fire</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्योती, अग्नी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्नादम्</span>
+    <span class="word-iast">annādam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. (annāda)</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी (annāda)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: ज्योतिरन्नादं</span><span class="bl-mr lang-mr">या खण्डात: ज्योतिरन्नादं</span></div>
+  <p class="word-meaning lang-en">an eater (neuter)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्नाद — खाणारे (नपुंसक)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वायुः</span>
+    <span class="word-iast">vāyuḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: वायुरन्नादो</span><span class="bl-mr lang-mr">या खण्डात: वायुरन्नादो</span></div>
+  <p class="word-meaning lang-en">wind, air</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वायू</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्नादः</span>
+    <span class="word-iast">annādaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. (annāda)</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी (annāda)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: वायुरन्नादो</span><span class="bl-mr lang-mr">या खण्डात: वायुरन्नादो</span></div>
+  <p class="word-meaning lang-en">an eater (masculine)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्नाद — खाणारा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आकाशः</span>
+    <span class="word-iast">ākāśaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: वान्नमाकाशोऽन्नाद</span><span class="bl-mr lang-mr">या खण्डात: वान्नमाकाशोऽन्नाद</span></div>
+  <p class="word-meaning lang-en">space, ākāśa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आकाश</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इन्द्रियाणि</span>
+    <span class="word-iast">indriyāṇi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. n.</span><span class="bl-mr lang-mr">प्रथमा अनेकवचन नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: वान्नमिन्द्रियाण्यन्नादानीन्द्रियाणि</span><span class="bl-mr lang-mr">या खण्डात: वान्नमिन्द्रियाण्यन्नादानीन्द्रियाणि</span></div>
+  <p class="word-meaning lang-en">the senses, the organs</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>इंद्रिये</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्नादानि</span>
+    <span class="word-iast">annādāni</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. n. (annāda)</span><span class="bl-mr lang-mr">प्रथमा अनेकवचन नपुंसकलिंगी (annāda)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: वान्नमिन्द्रियाण्यन्नादानीन्द्रियाणि</span><span class="bl-mr lang-mr">या खण्डात: वान्नमिन्द्रियाण्यन्नादानीन्द्रियाणि</span></div>
+  <p class="word-meaning lang-en">eaters (neuter plural)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्नाद — खाणारी (नपुंसक बहुवचन)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनः</span>
+    <span class="word-iast">manaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n.</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: मनोऽन्नादं</span><span class="bl-mr lang-mr">या खण्डात: मनोऽन्नादं</span></div>
+  <p class="word-meaning lang-en">the mind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बुद्धिः</span>
+    <span class="word-iast">buddhiḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. f.</span><span class="bl-mr lang-mr">प्रथमा एकवचन स्त्रीलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: बुद्धिरन्नादा</span><span class="bl-mr lang-mr">या खण्डात: बुद्धिरन्नादा</span></div>
+  <p class="word-meaning lang-en">the intellect</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बुद्धी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्नादा</span>
+    <span class="word-iast">annādā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. f. (annāda)</span><span class="bl-mr lang-mr">प्रथमा एकवचन स्त्रीलिंगी (annāda)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: बुद्धिरन्नादा</span><span class="bl-mr lang-mr">या खण्डात: बुद्धिरन्नादा</span></div>
+  <p class="word-meaning lang-en">an eater (feminine)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्नाद — खाणारी (स्त्रीलिंग)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अव्यक्तम्</span>
+    <span class="word-iast">avyaktam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n.</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: बुद्धिर्वान्नमव्यक्तमन्नदमव्यक्तं</span><span class="bl-mr lang-mr">या खण्डात: बुद्धिर्वान्नमव्यक्तमन्नदमव्यक्तं</span></div>
+  <p class="word-meaning lang-en">the unmanifest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अव्यक्त</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्नदम्</span>
+    <span class="word-iast">annadam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. (annāda; printed with short a here)</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी (annāda; छापलेले short सह येथे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: बुद्धिर्वान्नमव्यक्तमन्नदमव्यक्तं</span><span class="bl-mr lang-mr">या खण्डात: बुद्धिर्वान्नमव्यक्तमन्नदमव्यक्तं</span></div>
+  <p class="word-meaning lang-en">an eater (neuter; so printed)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्नाद — खाणारे (नपुंसक; असा पाठ आहे)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अक्षरम्</span>
+    <span class="word-iast">akṣaram</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n.</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: वान्नमक्षरमन्नादमक्षरं</span><span class="bl-mr lang-mr">या खण्डात: वान्नमक्षरमन्नादमक्षरं</span></div>
+  <p class="word-meaning lang-en">the Imperishable</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अक्षर, अविनाशी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मृत्युः</span>
+    <span class="word-iast">mṛtyuḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: मृत्युरन्नादो</span><span class="bl-mr lang-mr">या खण्डात: मृत्युरन्नादो</span></div>
+  <p class="word-meaning lang-en">Death</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मृत्यू</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वै</span>
+    <span class="word-iast">vai</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: मृत्युर्वै</span><span class="bl-mr lang-mr">या खण्डात: मृत्युर्वै</span></div>
+  <p class="word-meaning lang-en">indeed, verily</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परे</span>
+    <span class="word-iast">pare</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. sg. m.</span><span class="bl-mr lang-mr">सप्तमी एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: परे</span><span class="bl-mr lang-mr">या खण्डात: परे</span></div>
+  <p class="word-meaning lang-en">in the Supreme</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परमात, सर्वोच्चात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देवे</span>
+    <span class="word-iast">deve</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. sg. m.</span><span class="bl-mr lang-mr">सप्तमी एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: देव</span><span class="bl-mr lang-mr">या खण्डात: देव</span></div>
+  <p class="word-meaning lang-en">in the Deity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकी</span>
+    <span class="word-iast">ekī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (ekī-bhavati)</span><span class="bl-mr lang-mr">समास घटक (ekī-bhavati)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: एकीभवतीति</span><span class="bl-mr lang-mr">या खण्डात: एकीभवतीति</span></div>
+  <p class="word-meaning lang-en">one, unified (in ekī-bhavati, becomes one)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एक (एकीभवति — एक होतो)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवति</span>
+    <span class="word-iast"><span class="bl-en lang-en">bhavati</span><span class="bl-mr lang-mr">bhavati</span></span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, 3rd sg. pres. (√bhū)</span><span class="bl-mr lang-mr">क्रियापद, तृतीय पुरुष एकवचन वर्तमानकाळ (√bhū)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: एकीभवतीति</span><span class="bl-mr lang-mr">या खण्डात: एकीभवतीति</span></div>
+  <p class="word-meaning lang-en">becomes</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: एकीभवतीति</span><span class="bl-mr lang-mr">या खण्डात: एकीभवतीति</span></div>
+  <p class="word-meaning lang-en">thus — closing the statement</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे — कथनाचा शेवट</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परस्तात्</span>
+    <span class="word-iast">parastāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: परस्तान्न</span><span class="bl-mr lang-mr">या खण्डात: परस्तान्न</span></div>
+  <p class="word-meaning lang-en">beyond that, beyond the Supreme</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यापलीकडे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: परस्तान्न</span><span class="bl-mr lang-mr">या खण्डात: परस्तान्न</span></div>
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही, न</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्</span>
+    <span class="word-iast">sat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n.</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: सन्नासन्न</span><span class="bl-mr lang-mr">या खण्डात: सन्नासन्न</span></div>
+  <p class="word-meaning lang-en">being, existence</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्, अस्तित्व</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">असत्</span>
+    <span class="word-iast">asat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n.</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: सन्नासन्न</span><span class="bl-mr lang-mr">या खण्डात: सन्नासन्न</span></div>
+  <p class="word-meaning lang-en">non-being</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असत्, अनस्तित्व</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतत्</span>
+    <span class="word-iast">etat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. (pron. etad)</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी (सर्वनाम etad)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: सदसदित्येतन्निर्वाणानुशासनमिति</span><span class="bl-mr lang-mr">या खण्डात: सदसदित्येतन्निर्वाणानुशासनमिति</span></div>
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निर्वाण</span>
+    <span class="word-iast">nirvāṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (nirvāṇa-anuśāsana)</span><span class="bl-mr lang-mr">समास घटक (nirvāṇa-anuśāsana)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: सदसदित्येतन्निर्वाणानुशासनमिति</span><span class="bl-mr lang-mr">या खण्डात: सदसदित्येतन्निर्वाणानुशासनमिति</span></div>
+  <p class="word-meaning lang-en">final release, nirvāṇa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निर्वाण, परम मुक्ती</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुशासनम्</span>
+    <span class="word-iast">anuśāsanam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n.</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: सदसदित्येतन्निर्वाणानुशासनमिति</span><span class="bl-mr lang-mr">या खण्डात: सदसदित्येतन्निर्वाणानुशासनमिति</span></div>
+  <p class="word-meaning lang-en">teaching, exposition</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनुशासन, उपदेश</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वेद</span>
+    <span class="word-iast">veda</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (veda-anuśāsana)</span><span class="bl-mr lang-mr">समास घटक (veda-anuśāsana)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: वेदानुशासनमिति</span><span class="bl-mr lang-mr">या खण्डात: वेदानुशासनमिति</span></div>
+  <p class="word-meaning lang-en">the Veda</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेद</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>This single-sentence khaṇḍa is the eighth anuśāsana, and the Vyākhyā states its purpose directly: it is begun to reveal the true nature of Brahman as the substrate of all (sarvādhiṣṭhānaṃ brahma). The revelation proceeds by the pair food and eater. Whatever is grosser is &#x27;food&#x27; — a thing to be swallowed — and the subtler cause into which it resolves is its &#x27;eater&#x27;: earth is food for the waters that are its cause, water for fire, fire for wind, wind for space; then, turning inward, space is food for the senses, the senses for the mind, the mind for the intellect, the intellect for the unmanifest, the unmanifest for the Imperishable, and the Imperishable for Death. The chain is a ladder of dissolution read backwards through creation: each step is resolved into the cause that &#x27;eats&#x27; it, until even Death, the final eater of all beings, is himself eaten — he becomes one with the Supreme Deity. Beyond that there is neither being nor non-being nor both, and the khaṇḍa closes with the nirvāṇa refrain. The Vyākhyā glosses the opening members and marks the rest samanam, &#x27;as before&#x27;, referring the reader to the heart-series of khaṇḍa 13; the compression is the commentator&#x27;s own and is carried as printed.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>एकाच वाक्याचा हा खंड आठवे अनुशासन आहे, आणि व्याख्या त्याचा उद्देश थेट सांगते: सर्वांचे अधिष्ठान असलेल्या ब्रह्माचे यथार्थ स्वरूप प्रकट करण्यासाठी हा आरंभ आहे (सर्वाधिष्ठानं ब्रह्म). प्रकटीकरण अन्न व अन्नाद या जोडीने होते. जे स्थूल आहे ते &#x27;अन्न&#x27; — गिळले जाणारी वस्तू — आणि ज्यात ते लय पावते ते सूक्ष्म कारण त्याचा &#x27;अन्नाद&#x27;: पृथ्वी हे पाण्याचे अन्न, कारण पाणी तिचे कारण आहे; पाणी अग्नीचे, अग्नी वायूचे, वायू आकाशाचे; मग अंतर्मुख होत आकाश इंद्रियांचे, इंद्रिये मनाचे, मन बुद्धीचे, बुद्धी अव्यक्ताचे, अव्यक्त अक्षराचे आणि अक्षर मृत्यूचे अन्न. ही शृंखला म्हणजे सृष्टीतून उलट वाचलेली लयाची शिडी: प्रत्येक टप्पा त्याला &#x27;खाणाऱ्या&#x27; कारणात लय पावतो, आणि शेवटी सर्व प्राण्यांचा अंतिम अन्नाद असलेला मृत्यू स्वतःच खाल्ला जातो — तो परम देवात एक होतो. त्यापलीकडे ना सत्, ना असत्, ना दोन्ही, आणि खंड निर्वाण-पुनरुक्तीने संपतो. व्याख्या सुरुवातीचे सदस्य स्पष्ट करते आणि उरलेल्यांना &#x27;समानम्&#x27; — आधीप्रमाणे — असे म्हणून तेराव्या खंडातील हृदय-शृंखलेकडे वाचकाला नेते; हे संक्षेपण टीकाकाराचेच आहे आणि तसेच ठेवले आहे.</p></div>
+
+
+<div class="recnote"><b><span class="bl-en lang-en">Textual note.</span><span class="bl-mr lang-mr">पाठविषयक टीप.</span></b> <span class="bl-en lang-en">buddhirvānnam is corrected from the itx’s buddhirvānam on the chain’s own parallel: every other member of the food-and-eater series reads vānnam, and Wikisource agrees. The Adyar edition presents the whole chain with vā as a separate particle (buddhir vā annam).</span><span class="bl-mr lang-mr">buddhirvānnam हे साखळीच्याच समांतरावरून itx च्या buddhirvānam वरून दुरुस्त केले आहे: अन्न-भोक्ता मालिकेतील प्रत्येक इतर घटक vānnam वाचतो, आणि विकिस्रोत जुळतो. अड्यार आवृत्ती संपूर्ण साखळी vā हा स्वतंत्र निपात धरून मांडते (buddhir vā annam).</span></div>
+
+<div class="pagenav"><a href="khanda-13.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Khaṇḍa 13</span><span class="bl-mr lang-mr">खण्ड 13</span></div></a><a class="next" href="khanda-15.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Khaṇḍa 15</span><span class="bl-mr lang-mr">खण्ड 15</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Subāla Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">सुबाल उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'subala-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

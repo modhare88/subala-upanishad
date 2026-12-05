@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Khaṇḍa 10 — Subāla Upaniṣad: “अथ हैनं रैक्वः पप्रच्छ भगवन्कस्मिन्सर्वे सम्प्रतिष्ठिता भवन्तीति रसातललोकेष्विति होवाच…” — English and Marathi translation, word-by-word analysis and commentary. Subāla Upaniṣad Study.">
+<title>Khaṇḍa 10 — Subāla Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Subāla Upaniṣad Study</span><span class="bl-mr lang-mr">सुबाल उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Subāla</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Adhyāya 4 — Raikva's Questions</span><span class="bl-mr lang-mr">अध्याय 4 — रैक्वाचे प्रश्न</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Khaṇḍa 10</span><span class="bl-mr lang-mr">खण्ड 10</span></span>
+</div>
+<h1><span class="bl-en lang-en">Khaṇḍa 10</span><span class="bl-mr lang-mr">खण्ड 10</span></h1>
+<p class="meta"><span class="bl-en lang-en">Adhyāya 4 · चतुर्थोऽध्यायः — रैक्वप्रश्नाः · Khaṇḍa 10 of 16</span><span class="bl-mr lang-mr">अध्याय 4 · चतुर्थोऽध्यायः — रैक्वप्रश्नाः · खण्ड 10 / 16</span></p>
+<div class="pillrow"><span class="chandas"><span class="lang-mr">गद्य &mdash; 2 वाक्ये</span><span class="lang-sep"> &middot; </span><span class="lang-en">Form &middot; gadya (prose) &mdash; 2 sentences</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">अथ हैनं रैक्वः पप्रच्छ भगवन्कस्मिन्सर्वे सम्प्रतिष्ठिता भवन्तीति रसातललोकेष्विति होवाच कस्मिन्रसातललोका ओताश्च प्रोताश्चेति भूर्लोकेष्विति होवाच कस्मिन्भूर्लोका ओताश्च प्रोताश्चेति भुवर्लोकेष्विति होवाच कस्मिन्भुवर्लोका ओताश्च प्रोताश्चेति सुवर्लोकेष्विति होवाच कस्मिन्सुवर्लोका ओताश्च प्रोताश्चेति महर्लोकेष्विति होवाच कस्मिन्महर्लोका ओताश्च प्रोताश्चेति जनोलोकेष्विति होवाच कस्मिन् जनोलोका ओताश्च प्रोताश्चेति तपोलोकेष्विति होवाच कस्मिंस्तपोलोका ओताश्च प्रोताश्चेति सत्यलोकेष्विति होवाच कस्मिन्सत्यलोका ओताश्च प्रोताश्चेति प्रजापतिलोकेष्विति होवाच कस्मिन्प्रजापतिलोका ओताश्च प्रोताश्चेति ब्रह्मलोकेष्विति होवाच कस्मिन्ब्रह्मलोका ओताश्च प्रोताश्चेति सर्वलोका आत्मनि ब्रह्मणि मणय इवौताश्च प्रोताश्चेति स होवाचैवमेतान् लोकानात्मनि प्रतिष्ठितान्वेदात्मैव स भवतीत्येतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनम् ॥</div>
+  <div class="verse-iast">atha hainaṃ raikvaḥ papraccha bhagavankasminsarve sampratiṣṭhitā bhavantīti rasātalalokeṣviti hovāca kasminrasātalalokā otāśca protāśceti bhūrlokeṣviti hovāca kasminbhūrlokā otāśca protāśceti bhuvarlokeṣviti hovāca kasminbhuvarlokā otāśca protāśceti suvarlokeṣviti hovāca kasminsuvarlokā otāśca protāśceti maharlokeṣviti hovāca kasminmaharlokā otāśca protāśceti janolokeṣviti hovāca kasmin janolokā otāśca protāśceti tapolokeṣviti hovāca kasmiṃstapolokā otāśca protāśceti satyalokeṣviti hovāca kasminsatyalokā otāśca protāśceti prajāpatilokeṣviti hovāca kasminprajāpatilokā otāśca protāśceti brahmalokeṣviti hovāca kasminbrahmalokā otāśca protāśceti sarvalokā ātmani brahmaṇi maṇaya ivautāśca protāśceti sa hovācaivametān lokānātmani pratiṣṭhitānvedātmaiva sa bhavatītyetannirvāṇānuśāsanamiti vedānuśāsanamiti vedānuśāsanam ॥</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">१०.१ अथ ह एनं रैक्वः पप्रच्छ भगवन् कस्मिन् सर्वे सम्प्रतिष्ठिताः भवन्ति इति । रसातल-लोकेषु इति ह उवाच । कस्मिन् रसातल-लोकाः ओताः च प्रोताः च इति । भूर्-लोकेषु इति ह उवाच । कस्मिन् भूर्-लोकाः ओताः च प्रोताः च इति । भुवर्-लोकेषु इति ह उवाच । कस्मिन् भुवर्-लोकाः ओताः च प्रोताः च इति । सुवर्-लोकेषु इति ह उवाच । कस्मिन् सुवर्-लोकाः ओताः च प्रोताः च इति । महर्-लोकेषु इति ह उवाच । कस्मिन् महर्-लोकाः ओताः च प्रोताः च इति । जनो-लोकेषु इति ह उवाच । कस्मिन् जनो-लोकाः ओताः च प्रोताः च इति । तपो-लोकेषु इति ह उवाच । कस्मिन् तपो-लोकाः ओताः च प्रोताः च इति । सत्य-लोकेषु इति ह उवाच । कस्मिन् सत्य-लोकाः ओताः च प्रोताः च इति । प्रजापति-लोकेषु इति ह उवाच । कस्मिन् प्रजापति-लोकाः ओताः च प्रोताः च इति । ब्रह्म-लोकेषु इति ह उवाच । कस्मिन् ब्रह्म-लोकाः ओताः च प्रोताः च इति । सर्व-लोकाः आत्मनि ब्रह्मणि मणयः इव ओताः च प्रोताः च इति सः ह उवाच । १०.२ एवम् एतान् लोकान् आत्मनि प्रतिष्ठितान् वेद आत्मा एव सः भवति इति एतत् निर्वाण-अनुशासनम् इति वेद-अनुशासनम् इति वेद-अनुशासनम् ॥</div><div class="vig-iast">10.1 atha ha enaṃ raikvaḥ papraccha bhagavan kasmin sarve sampratiṣṭhitāḥ bhavanti iti | rasātala-lokeṣu iti ha uvāca | kasmin rasātala-lokāḥ otāḥ ca protāḥ ca iti | bhūr-lokeṣu iti ha uvāca | kasmin bhūr-lokāḥ otāḥ ca protāḥ ca iti | bhuvar-lokeṣu iti ha uvāca | kasmin bhuvar-lokāḥ otāḥ ca protāḥ ca iti | suvar-lokeṣu iti ha uvāca | kasmin suvar-lokāḥ otāḥ ca protāḥ ca iti | mahar-lokeṣu iti ha uvāca | kasmin mahar-lokāḥ otāḥ ca protāḥ ca iti | jano-lokeṣu iti ha uvāca | kasmin jano-lokāḥ otāḥ ca protāḥ ca iti | tapo-lokeṣu iti ha uvāca | kasmin tapo-lokāḥ otāḥ ca protāḥ ca iti | satya-lokeṣu iti ha uvāca | kasmin satya-lokāḥ otāḥ ca protāḥ ca iti | prajāpati-lokeṣu iti ha uvāca | kasmin prajāpati-lokāḥ otāḥ ca protāḥ ca iti | brahma-lokeṣu iti ha uvāca | kasmin brahma-lokāḥ otāḥ ca protāḥ ca iti | sarva-lokāḥ ātmani brahmaṇi maṇayaḥ iva otāḥ ca protāḥ ca iti saḥ ha uvāca | 10.2 evam etān lokān ātmani pratiṣṭhitān veda ātmā eva saḥ bhavati iti etat nirvāṇa-anuśāsanam iti veda-anuśāsanam iti veda-anuśāsanam ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">अथ ह एनं रैक्वः पप्रच्छ — भगवन्, कस्मिन् सर्वे सम्प्रतिष्ठिताः भवन्ति इति । रसातल-लोकेषु इति ह उवाच । कस्मिन् रसातल-लोकाः ओताः च प्रोताः च इति । भूर्-लोकेषु इति ह उवाच । कस्मिन् भूर्-लोकाः ओताः च प्रोताः च इति । भुवर्-लोकेषु इति ह उवाच । कस्मिन् भुवर्-लोकाः ओताः च प्रोताः च इति । सुवर्-लोकेषु इति ह उवाच । कस्मिन् सुवर्-लोकाः ओताः च प्रोताः च इति । महर्-लोकेषु इति ह उवाच । कस्मिन् महर्-लोकाः ओताः च प्रोताः च इति । जनो-लोकेषु इति ह उवाच । कस्मिन् जनो-लोकाः ओताः च प्रोताः च इति । तपो-लोकेषु इति ह उवाच । कस्मिन् तपो-लोकाः ओताः च प्रोताः च इति । सत्य-लोकेषु इति ह उवाच । कस्मिन् सत्य-लोकाः ओताः च प्रोताः च इति । प्रजापति-लोकेषु इति ह उवाच । कस्मिन् प्रजापति-लोकाः ओताः च प्रोताः च इति । ब्रह्म-लोकेषु इति ह उवाच । कस्मिन् ब्रह्म-लोकाः ओताः च प्रोताः च इति । सर्व-लोकाः आत्मनि ब्रह्मणि मणयः इव ओताः च प्रोताः च इति सः ह उवाच । एवम् एतान् लोकान् आत्मनि प्रतिष्ठितान् (यः) वेद, सः आत्मा एव भवति इति । एतत् निर्वाण-अनुशासनम् इति, वेद-अनुशासनम् इति, वेद-अनुशासनम् ।</div><div class="vig-iast">atha ha enaṃ raikvaḥ papraccha — bhagavan, kasmin sarve sampratiṣṭhitāḥ bhavanti iti | rasātala-lokeṣu iti ha uvāca | kasmin rasātala-lokāḥ otāḥ ca protāḥ ca iti | bhūr-lokeṣu iti ha uvāca | kasmin bhūr-lokāḥ otāḥ ca protāḥ ca iti | bhuvar-lokeṣu iti ha uvāca | kasmin bhuvar-lokāḥ otāḥ ca protāḥ ca iti | suvar-lokeṣu iti ha uvāca | kasmin suvar-lokāḥ otāḥ ca protāḥ ca iti | mahar-lokeṣu iti ha uvāca | kasmin mahar-lokāḥ otāḥ ca protāḥ ca iti | jano-lokeṣu iti ha uvāca | kasmin jano-lokāḥ otāḥ ca protāḥ ca iti | tapo-lokeṣu iti ha uvāca | kasmin tapo-lokāḥ otāḥ ca protāḥ ca iti | satya-lokeṣu iti ha uvāca | kasmin satya-lokāḥ otāḥ ca protāḥ ca iti | prajāpati-lokeṣu iti ha uvāca | kasmin prajāpati-lokāḥ otāḥ ca protāḥ ca iti | brahma-lokeṣu iti ha uvāca | kasmin brahma-lokāḥ otāḥ ca protāḥ ca iti | sarva-lokāḥ ātmani brahmaṇi maṇayaḥ iva otāḥ ca protāḥ ca iti saḥ ha uvāca | evam etān lokān ātmani pratiṣṭhitān (yaḥ) veda, saḥ ātmā eva bhavati iti | etat nirvāṇa-anuśāsanam iti, veda-anuśāsanam iti, veda-anuśāsanam |</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Then Raikva asked Him: &quot;O Lord, where do all things rest? He replied: &quot;In the worlds of Rasāṭala (or nether worlds).&quot;</p><p>&quot;In what are these (Rasāṭala worlds) woven warp and woof?&quot; He replied: &quot;In the worlds of Bhūḥ.&quot;</p><p>&quot;In what are these (worlds of Bhūḥ) woven warp and woof?&quot; He replied: &quot;In the worlds of Bhuvaḥ.&quot;</p><p>&quot;In what are these (Bhuvaḥ worlds) woven warp and woof?&quot; &quot;In the worlds of Suvaḥ.&quot;</p><p>&quot;In what are these (Suvaḥ worlds) woven warp and woof?&quot; &quot;In the worlds of Mahaḥ.&quot;</p><p>In what are these (Mahaḥ worlds) woven warp and woof?&quot; &quot;In the Janaloka.&quot;</p><p>&quot;In what are these (Jana worlds) woven warp and woof?&quot; &quot;In the Ṭapoloka.&quot;</p><p>&quot;In what are these (Ṭapolokas) woven warp and woof?&quot; &quot;In the Saṭya loka.&quot;</p><p>&quot;In what are these (Saṭya worlds) woven warp and woof?&quot; &quot;In the Prajāpaṭi loka.&quot;</p><p>&quot;In what are these (Prajāpaṭi worlds) woven warp and woof?&quot; &quot;In the Brahmaloka.&quot;</p><p>&quot;In what are these (Brahma worlds) woven warp and woof?&quot; &quot;In the Sarvaloka.&quot;</p><p>&quot;In what are these (Sarva lokas) woven warp and woof?&quot; &quot;In Āṭmā—which is Brahman, like beads (in a rosary) warp-wise and woof-wise.&quot;</p><p>Then he said: &quot;All these rest in Āṭmā, and he who knows this, becomes Āṭmā itself. Thus is the exposition of Nirvāṇa. Thus is the exposition of the Veḍas; yea, thus is the exposition of the Veḍas.&quot;</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मग रैक्वाने त्याला विचारले — &quot;भगवन्, सर्व काही कशात प्रतिष्ठित आहे?&quot; तो म्हणाला — &quot;रसातल लोकांत.&quot; &quot;रसातल लोक कशात ओतप्रोत विणलेले आहेत?&quot; तो म्हणाला — &quot;भूर्लोकांत.&quot; &quot;भूर्लोक कशात ओतप्रोत विणलेले आहेत?&quot; तो म्हणाला — &quot;भुवर्लोकांत.&quot; &quot;भुवर्लोक कशात ओतप्रोत विणलेले आहेत?&quot; तो म्हणाला — &quot;सुवर्लोकांत.&quot; &quot;सुवर्लोक कशात ओतप्रोत विणलेले आहेत?&quot; तो म्हणाला — &quot;महर्लोकांत.&quot; &quot;महर्लोक कशात ओतप्रोत विणलेले आहेत?&quot; तो म्हणाला — &quot;जनोलोकांत.&quot; &quot;जनोलोक कशात ओतप्रोत विणलेले आहेत?&quot; तो म्हणाला — &quot;तपोलोकांत.&quot; &quot;तपोलोक कशात ओतप्रोत विणलेले आहेत?&quot; तो म्हणाला — &quot;सत्यलोकांत.&quot; &quot;सत्यलोक कशात ओतप्रोत विणलेले आहेत?&quot; तो म्हणाला — &quot;प्रजापतिलोकांत.&quot; &quot;प्रजापतिलोक कशात ओतप्रोत विणलेले आहेत?&quot; तो म्हणाला — &quot;ब्रह्मलोकांत.&quot; &quot;ब्रह्मलोक कशात ओतप्रोत विणलेले आहेत?&quot; तो म्हणाला — &quot;सर्व लोक आत्म्यात, ब्रह्मात, मण्यांप्रमाणे ओतप्रोत विणलेले आहेत.&quot; जो हे लोक अशा प्रकारे आत्म्यात प्रतिष्ठित आहेत असे जाणतो, तो आत्माच होतो. हे निर्वाणाचे अनुशासन आहे, हे वेदांचे अनुशासन आहे, होय, हे वेदांचे अनुशासन आहे.</p></div></div>
+</div>
+
+<h2>उपनिषद्ब्रह्मयोगिव्याख्या &middot; Upaniṣadbrahmayogin's Vyākhyā</h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the commentary in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत भाष्य</span></div>
+  <div class="deva"><p>दशमः खण्डः
+सर्वलोकानां ब्रह्मात्मनि प्रतिष्ठितत्वम्—
+अथ हैनं रैक्वः पप्रच्छ भगवन् कस्मिन् सर्वे सम्प्रतिष्ठिता भवन्तीति । रसातललोकेष्विति होवाच । कस्मिन् रसातललोका ओताश्च प्रोताश्चेति । मूलोकेष्विति होवाच । कस्मिन् मूलोका ओताश्च प्रोताश्चेति । भुवर्लोकेष्विति होवाच । कस्मिन् भुवर्लोका ओताश्च प्रोताश्चेति । सुवर्लोकेष्विति होवाच । कस्मिन् सुवर्लोका ओताश्च प्रोताश्चेति । महर्लोकेष्विति होवाच । कस्मिन् महर्लोका ओताश्च प्रोताश्चेति । जनोलोकेष्विति होवाच । कस्मिन् जनोलोका ओताश्च प्रोताश्चेति । तपोलोकेष्विति होवाच । कस्मिन् तपोलोका ओताश्च प्रोताश्चेति । सत्यलोकेष्विति होवाच । कस्मिन् सत्यलोका ओताश्च प्रोताश्चेति । प्रजापतिलोकेष्विति होवाच । कस्मिन् प्रजापतिलोका ओताश्च प्रोताश्चेति । ब्रह्मलोकेष्विति होवाच । कस्मिन् ब्रह्मलोका ओताश्च प्रोताश्चेति ।</p><p>आत्मनि सर्वलोका ब्रह्मणि मणय इवौताश्च प्रोताश्चेति स होवाच ॥ १ ॥
+सर्वाप्ययप्राधान्येन रैक्वप्रश्नानुरोधेन ब्रह्मयाथात्म्यमुपदिश्य पुनः प्रतिष्ठाप्राधान्येन प्रकटयति—अथेत्यादिना । अप्ययप्रश्नानन्तरं एनं घोराङ्गिरसं रैक्वः पप्रच्छ हे भगवन् कस्मिन्नु सर्वे सलोकिलोका सम्प्रतिष्ठिता भवन्तीति । स तस्मै होवाच एवं पृष्टवते । किमिति रसातललोकेष्विति होवाच । बहुवचनं तद्गतावान्तरभेदविवक्षया । प्रथमं तत्रैव सर्वप्रतिष्ठोपदेशो युज्यते रसातलाधस्तनलोकाभावात् जडस्य निराधारतया । तदाधारं कस्मिन्नित्यादि पृच्छति—कस्मिन् रसातललोका ओताश्च प्रोताश्चेति । पटगततिर्यगूर्ध्वतन्तुवत् । भूलोकेष्विति होवाच । कस्मिन् इत्यादि समानम् । तत्रापि पृच्छति—कस्मिन् ब्रह्मलोका ओताश्च प्रोताश्चेति । तस्यैव सर्वलोकाधिकरणत्वमाह—सर्वलोका आत्मनि ब्रह्मणि मणय इवेति । यस्मादेवं ब्रह्मलोकाश्रयत्वात् स्वातिरिक्ताश्रयाभावाच्च पटे तन्तव इव सर्वलोका ओताश्च प्रोताश्च । स सोऽयमात्मा होवाच ॥ १ ॥</p><p>तादृशब्रह्मवेदनफलम्—
+यो एवमेतान् लोकानात्मनि प्रतिष्ठितान् वेदात्मैव स भवतीत्येवं तदेतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनम् ॥ २ ॥
+आत्मनि य एवमेतान् रसातलादिप्रजापतिलोकान्तान् प्रतिष्ठितान् वेद सोऽयं मुनिः आत्मैव भवति आत्ममात्रमेव । आधेयत्वसापक्षाधारतापाये ॥ २ ॥
+इति दशमः खण्डः</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>The Tenth Khaṇḍa. That all the worlds are established in the Brahman-Self — “Then Raikva asked him: &#x27;Bhagavan, in what are all things established?&#x27; &#x27;In the Rasātala worlds&#x27;, he said. &#x27;In what are the Rasātala worlds woven, warp and woof?&#x27; &#x27;In the Mūloka worlds&#x27;, he said. &#x27;In what are the Mūloka worlds woven, warp and woof?&#x27; &#x27;In the Bhuvar worlds&#x27;, he said. &#x27;In what are the Bhuvar worlds woven, warp and woof?&#x27; &#x27;In the Suvar worlds&#x27;, he said. &#x27;In what are the Suvar worlds woven, warp and woof?&#x27; &#x27;In the Mahar worlds&#x27;, he said. &#x27;In what are the Mahar worlds woven, warp and woof?&#x27; &#x27;In the Jana worlds&#x27;, he said. &#x27;In what are the Jana worlds woven, warp and woof?&#x27; &#x27;In the Tapo worlds&#x27;, he said. &#x27;In what are the Tapo worlds woven, warp and woof?&#x27; &#x27;In the Satya worlds&#x27;, he said. &#x27;In what are the Satya worlds woven, warp and woof?&#x27; &#x27;In the Prajāpati worlds&#x27;, he said. &#x27;In what are the Prajāpati worlds woven, warp and woof?&#x27; &#x27;In the Brahmā worlds&#x27;, he said. &#x27;In what are the Brahmā worlds woven, warp and woof?&#x27;</p><p>&#x27;In the Self all the worlds are woven, warp and woof, in Brahman, like gems [on a thread]&#x27; — so he said.” (1) Having taught the true nature of Brahman with dissolution predominant, in response to Raikva&#x27;s question, [the text] now makes it manifest with establishment predominant — beginning with “Then…”. After the question about dissolution, Raikva asked him, Ghora Āṅgirasa: “Bhagavan, in what, pray, are all things, together with their worlds, established?” To him who had asked thus, he said. What? “&#x27;In the Rasātala worlds&#x27;, he said.” The plural is with a view to the subordinate distinctions within them. First, the teaching that everything is established there is fitting, because there is no world below Rasātala, and because the inert [world] is not [left] without a support. “In what is its support?” — with such [words] he asks: “In what are the Rasātala worlds woven, warp and woof?” — like the crosswise and lengthwise threads in a cloth. “&#x27;In the Bhūloka worlds&#x27;, he said.” “In what…” and so on is the same. There too he asks: “In what are the Brahmā worlds woven, warp and woof?” [The text] declares that he alone is the substrate of all the worlds — “All the worlds, in the Self, in Brahman, like gems”. Because the Brahmā worlds thus have [him as] support, and because there is no support other than himself, all the worlds are woven, warp and woof, like threads in a cloth. “He — that very Self — said [this].” (1)</p><p>The fruit of knowing such a Brahman — “Who knows thus these worlds as established in the Self becomes the Self itself — thus that [is]. That is the Instruction of Nirvāṇa, the instruction of the Veda, the instruction of the Veda.” (2) The sage who knows thus these worlds, from the Rasātala worlds up to the Prajāpati worlds, as established in the Self — he becomes the Self itself, mere Self alone — when the support-hood that is relative to the supported is removed. (2) Here ends the Tenth Khaṇḍa.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दहावा खण्ड. सर्व लोक ब्रह्मात्म्यात प्रतिष्ठित आहेत — “मग रैक्वाने त्याला विचारले: ‘भगवन्, सर्व कशात प्रतिष्ठित आहेत?’ ‘रसातल लोकांमध्ये’, तो म्हणाला. ‘रसातल लोक कशात विणलेले आहेत, आडवे व उभे?’ ‘मूलोकांमध्ये’, तो म्हणाला. ‘मूलोक कशात विणलेले आहेत, आडवे व उभे?’ ‘भुवर्लोकांमध्ये’, तो म्हणाला. ‘भुवर्लोक कशात विणलेले आहेत, आडवे व उभे?’ ‘सुवर्लोकांमध्ये’, तो म्हणाला. ‘सुवर्लोक कशात विणलेले आहेत, आडवे व उभे?’ ‘महर्लोकांमध्ये’, तो म्हणाला. ‘महर्लोक कशात विणलेले आहेत, आडवे व उभे?’ ‘जनोलोकांमध्ये’, तो म्हणाला. ‘जनोलोक कशात विणलेले आहेत, आडवे व उभे?’ ‘तपोलोकांमध्ये’, तो म्हणाला. ‘तपोलोक कशात विणलेले आहेत, आडवे व उभे?’ ‘सत्यलोकांमध्ये’, तो म्हणाला. ‘सत्यलोक कशात विणलेले आहेत, आडवे व उभे?’ ‘प्रजापती लोकांमध्ये’, तो म्हणाला. ‘प्रजापती लोक कशात विणलेले आहेत, आडवे व उभे?’ ‘ब्रह्मलोकांमध्ये’, तो म्हणाला. ‘ब्रह्मलोक कशात विणलेले आहेत, आडवे व उभे?’</p><p>‘आत्म्यात सर्व लोक ब्रह्मामध्ये मण्यांप्रमाणे विणलेले आहेत, आडवे व उभे’ — असे तो म्हणाला.” (1) रैक्वाच्या प्रश्नाला उत्तर म्हणून विलयाच्या प्रधानतेने ब्रह्माचे यथार्थ स्वरूप शिकवून, आता [मजकूर] प्रतिष्ठेच्या प्रधानतेने ते प्रकट करतो — “मग…” इत्यादींनी. विलयाच्या प्रश्नानंतर रैक्वाने त्याला, घोर आंगिरसाला, विचारले: “भगवन्, सर्व, त्यांच्या लोकांसह, खरोखर कशात प्रतिष्ठित आहेत?” असे विचारणाऱ्या त्याला तो म्हणाला. काय? “‘रसातल लोकांमध्ये’, तो म्हणाला.” बहुवचन त्यातील अवांतर भेद लक्षात घेऊन आहे. प्रथम, सर्वांची प्रतिष्ठा तिथेच असल्याचे शिकवणे योग्य आहे, रसातलाखाली लोक नसल्यामुळे आणि जड [जग] आधाराविना [ठेवले जात] नसल्यामुळे. “त्याचा आधार कशात?” — अशा [शब्दांनी] तो विचारतो: “रसातल लोक कशात विणलेले आहेत, आडवे व उभे?” — वस्त्रातील आडव्या व उभ्या धाग्यांप्रमाणे. “‘भूलोकांमध्ये’, तो म्हणाला.” “कशात…” इत्यादी तसेच. तिथेही तो विचारतो: “ब्रह्मलोक कशात विणलेले आहेत, आडवे व उभे?” [मजकूर] तो एकटाच सर्व लोकांचे अधिष्ठान असल्याचे सांगतो — “सर्व लोक, आत्म्यात, ब्रह्मामध्ये, मण्यांप्रमाणे”. ब्रह्मलोकांचा आश्रय अशा प्रकारे [तो] असल्यामुळे आणि स्वतःहून वेगळा आश्रय नसल्यामुळे, सर्व लोक वस्त्रातील धाग्यांप्रमाणे आडवे व उभे विणलेले आहेत. “तो — तोच आत्मा — म्हणाला.” (1)</p><p>अशा ब्रह्माला जाणण्याचे फळ — “जो हे लोक आत्म्यात प्रतिष्ठित म्हणून असे जाणतो तो आत्माच होतो — असे ते [आहे]. हेच निर्वाणाचे अनुशासन, वेदाचे अनुशासन, वेदाचे अनुशासन.” (2) जो मुनी रसातल लोकांपासून प्रजापती लोकांपर्यंतचे हे लोक आत्म्यात प्रतिष्ठित म्हणून असे जाणतो — तो आत्माच होतो, केवळ आत्मामात्र — आधेयाच्या अपेक्षेने असलेले आधारत्व निघून गेल्यावर. (2) इथे दहावा खण्ड संपतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अथ</span>
+    <span class="word-iast">atha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: अथ</span><span class="bl-mr lang-mr">या खण्डात: अथ</span></div>
+  <p class="word-meaning lang-en">then, now — opening the next question</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मग, आता — पुढील प्रश्नाचा आरंभ</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ह</span>
+    <span class="word-iast">ha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: हैनं</span><span class="bl-mr lang-mr">या खण्डात: हैनं</span></div>
+  <p class="word-meaning lang-en">indeed, certainly (narrative particle)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर (कथनसूचक अव्यय)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एनम्</span>
+    <span class="word-iast">enam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. m. (pron. ayam)</span><span class="bl-mr lang-mr">द्वितीया एकवचन पुल्लिंगी (सर्वनाम ayam)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: हैनं</span><span class="bl-mr lang-mr">या खण्डात: हैनं</span></div>
+  <p class="word-meaning lang-en">him — the teacher</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला — गुरूला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रैक्वः</span>
+    <span class="word-iast">raikvaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m., proper name</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी, विशेषनाम</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: रैक्वः</span><span class="bl-mr lang-mr">या खण्डात: रैक्वः</span></div>
+  <p class="word-meaning lang-en">Raikva, the questioner</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रैक्व, प्रश्नकर्ता</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पप्रच्छ</span>
+    <span class="word-iast">papraccha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, 3rd sg. perf. (√prach)</span><span class="bl-mr lang-mr">क्रियापद, तृतीय पुरुष एकवचन परोक्ष भूतकाळ (√prach)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: पप्रच्छ</span><span class="bl-mr lang-mr">या खण्डात: पप्रच्छ</span></div>
+  <p class="word-meaning lang-en">asked, questioned</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विचारले, प्रश्न केला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भगवन्</span>
+    <span class="word-iast">bhagavan</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">voc. sg. m.</span><span class="bl-mr lang-mr">संबोधन एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: भगवन्</span><span class="bl-mr lang-mr">या खण्डात: भगवन्</span></div>
+  <p class="word-meaning lang-en">O Lord, O venerable one</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे भगवन्, हे पूज्य</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कस्मिन्</span>
+    <span class="word-iast">kasmin</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. sg. m./n. (pron. kim)</span><span class="bl-mr lang-mr">सप्तमी एकवचन पुल्लिंगी/नपुंसकलिंगी (सर्वनाम kim)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: कस्मिन्</span><span class="bl-mr lang-mr">या खण्डात: कस्मिन्</span></div>
+  <p class="word-meaning lang-en">in what, in whom</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कशात, कोणात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वे</span>
+    <span class="word-iast">sarve</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. m. (pron. sarva)</span><span class="bl-mr lang-mr">प्रथमा अनेकवचन पुल्लिंगी (सर्वनाम sarva)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: सर्वे</span><span class="bl-mr lang-mr">या खण्डात: सर्वे</span></div>
+  <p class="word-meaning lang-en">all (things, beings)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व (वस्तू, प्राणी)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सम्प्रतिष्ठिताः</span>
+    <span class="word-iast">sampratiṣṭhitāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. m. (ppp. of sam-pra-√sthā)</span><span class="bl-mr lang-mr">प्रथमा अनेकवचन पुल्लिंगी (भूतकालवाचक कर्मणि कृदंत sam-pra-√sthā चे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: सम्प्रतिष्ठिता</span><span class="bl-mr lang-mr">या खण्डात: सम्प्रतिष्ठिता</span></div>
+  <p class="word-meaning lang-en">firmly established, resting</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रतिष्ठित, स्थिरावलेले</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवन्ति</span>
+    <span class="word-iast">bhavanti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, 3rd pl. pres. (√bhū)</span><span class="bl-mr lang-mr">क्रियापद, तृतीय पुरुष अनेकवचन वर्तमानकाळ (√bhū)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: भवन्तीति</span><span class="bl-mr lang-mr">या खण्डात: भवन्तीति</span></div>
+  <p class="word-meaning lang-en">are, become</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आहेत, होतात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: इति</span><span class="bl-mr lang-mr">या खण्डात: इति</span></div>
+  <p class="word-meaning lang-en">thus — marking the end of a quotation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे — उद्धरणाचा शेवट दर्शवणारे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रसातल</span>
+    <span class="word-iast">rasātala</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (loc. in rasātala-loka)</span><span class="bl-mr lang-mr">समास घटक (सप्तमी मध्ये rasātala-loka)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: रसातललोकेषु</span><span class="bl-mr lang-mr">या खण्डात: रसातललोकेषु</span></div>
+  <p class="word-meaning lang-en">Rasātala, the lowest nether world — the Vyākhyā: the chain begins here because there is no world below it</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रसातल, सर्वांत खालचा पाताळलोक — व्याख्या: त्याखाली दुसरा लोक नाही म्हणून साखळी येथून सुरू होते</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लोकेषु</span>
+    <span class="word-iast">lokeṣu</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. pl. m.</span><span class="bl-mr lang-mr">सप्तमी अनेकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: रसातललोकेषु</span><span class="bl-mr lang-mr">या खण्डात: रसातललोकेषु</span></div>
+  <p class="word-meaning lang-en">in the worlds</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोकांत</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उवाच</span>
+    <span class="word-iast">uvāca</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, 3rd sg. perf. (√vac)</span><span class="bl-mr lang-mr">क्रियापद, तृतीय पुरुष एकवचन परोक्ष भूतकाळ (√vac)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: होवाच</span><span class="bl-mr lang-mr">या खण्डात: होवाच</span></div>
+  <p class="word-meaning lang-en">said, replied</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>म्हणाला, उत्तर दिले</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लोकाः</span>
+    <span class="word-iast">lokāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. m.</span><span class="bl-mr lang-mr">प्रथमा अनेकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: रसातललोका</span><span class="bl-mr lang-mr">या खण्डात: रसातललोका</span></div>
+  <p class="word-meaning lang-en">the worlds</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोक (अनेक)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ओताः</span>
+    <span class="word-iast">otāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. m. (ppp. of ā-√ve)</span><span class="bl-mr lang-mr">प्रथमा अनेकवचन पुल्लिंगी (भूतकालवाचक कर्मणि कृदंत ā-√ve चे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: ओताश्च</span><span class="bl-mr lang-mr">या खण्डात: ओताश्च</span></div>
+  <p class="word-meaning lang-en">woven lengthwise, warp-wise — the Vyākhyā: like the lengthwise threads in a cloth (tiryag-ūrdhva-tantu)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ताण्याप्रमाणे लांबीने विणलेले, ओत — व्याख्या: वस्त्रातील लांब धाग्यांप्रमाणे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: ओताश्च</span><span class="bl-mr lang-mr">या खण्डात: ओताश्च</span></div>
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रोताः</span>
+    <span class="word-iast">protāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. m. (ppp. of pra-√ve)</span><span class="bl-mr lang-mr">प्रथमा अनेकवचन पुल्लिंगी (भूतकालवाचक कर्मणि कृदंत pra-√ve चे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: प्रोताश्च</span><span class="bl-mr lang-mr">या खण्डात: प्रोताश्च</span></div>
+  <p class="word-meaning lang-en">woven crosswise, woof-wise</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाण्याप्रमाणे रुंदीने विणलेले, प्रोत</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूर्</span>
+    <span class="word-iast">bhūr</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (bhūr-loka)</span><span class="bl-mr lang-mr">समास घटक (bhūr-loka)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: भूर्लोकेषु</span><span class="bl-mr lang-mr">या खण्डात: भूर्लोकेषु</span></div>
+  <p class="word-meaning lang-en">Bhūḥ, the earth-world</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भूः, पृथ्वीलोक</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भुवर्</span>
+    <span class="word-iast">bhuvar</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (bhuvar-loka)</span><span class="bl-mr lang-mr">समास घटक (bhuvar-loka)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: भुवर्लोकेषु</span><span class="bl-mr lang-mr">या खण्डात: भुवर्लोकेषु</span></div>
+  <p class="word-meaning lang-en">Bhuvaḥ, the mid-region world</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भुवः, अंतरिक्षलोक</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुवर्</span>
+    <span class="word-iast">suvar</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (suvar-loka)</span><span class="bl-mr lang-mr">समास घटक (suvar-loka)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: सुवर्लोकेषु</span><span class="bl-mr lang-mr">या खण्डात: सुवर्लोकेषु</span></div>
+  <p class="word-meaning lang-en">Suvaḥ, the heaven world</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुवः, स्वर्गलोक</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महर्</span>
+    <span class="word-iast">mahar</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (mahar-loka)</span><span class="bl-mr lang-mr">समास घटक (mahar-loka)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: महर्लोकेषु</span><span class="bl-mr lang-mr">या खण्डात: महर्लोकेषु</span></div>
+  <p class="word-meaning lang-en">Mahaḥ, the world of the great ones</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महः, महर्षींचा लोक</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जनो</span>
+    <span class="word-iast">jano</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (jano-loka, for janaḥ)</span><span class="bl-mr lang-mr">समास घटक (jano-loka, साठी janaḥ)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: जनोलोकेषु</span><span class="bl-mr lang-mr">या खण्डात: जनोलोकेषु</span></div>
+  <p class="word-meaning lang-en">Jana, the world of the born (gods&#x27; offspring)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जन, देवसंततीचा लोक</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तपो</span>
+    <span class="word-iast">tapo</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (tapo-loka, for tapaḥ)</span><span class="bl-mr lang-mr">समास घटक (tapo-loka, साठी tapaḥ)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: तपोलोकेषु</span><span class="bl-mr lang-mr">या खण्डात: तपोलोकेषु</span></div>
+  <p class="word-meaning lang-en">Tapas, the world of austerity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तप, तपस्व्यांचा लोक</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्य</span>
+    <span class="word-iast">satya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (satya-loka)</span><span class="bl-mr lang-mr">समास घटक (satya-loka)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: सत्यलोकेषु</span><span class="bl-mr lang-mr">या खण्डात: सत्यलोकेषु</span></div>
+  <p class="word-meaning lang-en">Satya, the world of truth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य, सत्याचा लोक</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रजापति</span>
+    <span class="word-iast">prajāpati</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (prajāpati-loka)</span><span class="bl-mr lang-mr">समास घटक (prajāpati-loka)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: प्रजापतिलोकेषु</span><span class="bl-mr lang-mr">या खण्डात: प्रजापतिलोकेषु</span></div>
+  <p class="word-meaning lang-en">Prajāpati, lord of creatures</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रजापति, प्रजांचा स्वामी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्म</span>
+    <span class="word-iast">brahma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (brahma-loka)</span><span class="bl-mr lang-mr">समास घटक (brahma-loka)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: ब्रह्मलोकेषु</span><span class="bl-mr lang-mr">या खण्डात: ब्रह्मलोकेषु</span></div>
+  <p class="word-meaning lang-en">Brahmā, the creator (in brahma-loka, his world)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मा, सृष्टिकर्ता (ब्रह्मलोकात)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्व</span>
+    <span class="word-iast">sarva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member / adj. (sarva-loka)</span><span class="bl-mr lang-mr">समास घटक / विशेषण (sarva-loka)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: सर्वलोका</span><span class="bl-mr lang-mr">या खण्डात: सर्वलोका</span></div>
+  <p class="word-meaning lang-en">all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मनि</span>
+    <span class="word-iast">ātmani</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. sg. m.</span><span class="bl-mr lang-mr">सप्तमी एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: आत्मनि</span><span class="bl-mr lang-mr">या खण्डात: आत्मनि</span></div>
+  <p class="word-meaning lang-en">in the Self, in Ātman</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्यात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मणि</span>
+    <span class="word-iast">brahmaṇi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. sg. n.</span><span class="bl-mr lang-mr">सप्तमी एकवचन नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: ब्रह्मणि</span><span class="bl-mr lang-mr">या खण्डात: ब्रह्मणि</span></div>
+  <p class="word-meaning lang-en">in Brahman</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मणयः</span>
+    <span class="word-iast">maṇayaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. m.</span><span class="bl-mr lang-mr">प्रथमा अनेकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: मणय</span><span class="bl-mr lang-mr">या खण्डात: मणय</span></div>
+  <p class="word-meaning lang-en">beads, gems — strung on the thread of the Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मणी — आत्म्याच्या दोऱ्यात ओवलेले</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इव</span>
+    <span class="word-iast">iva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: इवौताश्च</span><span class="bl-mr lang-mr">या खण्डात: इवौताश्च</span></div>
+  <p class="word-meaning lang-en">like, as</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रमाणे, सारखे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सः</span>
+    <span class="word-iast">saḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. (pron. tad)</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी (सर्वनाम tad)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: स</span><span class="bl-mr lang-mr">या खण्डात: स</span></div>
+  <p class="word-meaning lang-en">he, that one</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एवम्</span>
+    <span class="word-iast">evam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: एवमेतान्</span><span class="bl-mr lang-mr">या खण्डात: एवमेतान्</span></div>
+  <p class="word-meaning lang-en">thus, in this way</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अशा प्रकारे, असे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतान्</span>
+    <span class="word-iast">etān</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. pl. m. (pron. etad)</span><span class="bl-mr lang-mr">द्वितीया अनेकवचन पुल्लिंगी (सर्वनाम etad)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: एतान्</span><span class="bl-mr lang-mr">या खण्डात: एतान्</span></div>
+  <p class="word-meaning lang-en">these</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>या (लोकांना)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लोकान्</span>
+    <span class="word-iast">lokān</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. pl. m.</span><span class="bl-mr lang-mr">द्वितीया अनेकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: लोकानात्मनि</span><span class="bl-mr lang-mr">या खण्डात: लोकानात्मनि</span></div>
+  <p class="word-meaning lang-en">the worlds (as object)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोकांना</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रतिष्ठितान्</span>
+    <span class="word-iast">pratiṣṭhitān</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. pl. m. (ppp. of prati-√sthā)</span><span class="bl-mr lang-mr">द्वितीया अनेकवचन पुल्लिंगी (भूतकालवाचक कर्मणि कृदंत prati-√sthā चे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: प्रतिष्ठितान्वेद</span><span class="bl-mr lang-mr">या खण्डात: प्रतिष्ठितान्वेद</span></div>
+  <p class="word-meaning lang-en">resting, established</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रतिष्ठित, स्थिरावलेल्या</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वेद</span>
+    <span class="word-iast">veda</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, 3rd sg. pres. (√vid, Vedic form)</span><span class="bl-mr lang-mr">क्रियापद, तृतीय पुरुष एकवचन वर्तमानकाळ (√vid, वैदिक रूप)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: प्रतिष्ठितान्वेद</span><span class="bl-mr lang-mr">या खण्डात: प्रतिष्ठितान्वेद</span></div>
+  <p class="word-meaning lang-en">knows</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाणतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मा</span>
+    <span class="word-iast">ātmā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: आत्मैव</span><span class="bl-mr lang-mr">या खण्डात: आत्मैव</span></div>
+  <p class="word-meaning lang-en">the Self, Ātman</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: आत्मैव</span><span class="bl-mr lang-mr">या खण्डात: आत्मैव</span></div>
+  <p class="word-meaning lang-en">alone, itself, only</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च, स्वतःच</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवति</span>
+    <span class="word-iast"><span class="bl-en lang-en">bhavati</span><span class="bl-mr lang-mr">bhavati</span></span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, 3rd sg. pres. (√bhū)</span><span class="bl-mr lang-mr">क्रियापद, तृतीय पुरुष एकवचन वर्तमानकाळ (√bhū)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: भवतीत्येतत्</span><span class="bl-mr lang-mr">या खण्डात: भवतीत्येतत्</span></div>
+  <p class="word-meaning lang-en">becomes, is</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होतो, आहे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतत्</span>
+    <span class="word-iast">etat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. (pron. etad)</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी (सर्वनाम etad)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: इत्येतन्निर्वाणानुशासनम्</span><span class="bl-mr lang-mr">या खण्डात: इत्येतन्निर्वाणानुशासनम्</span></div>
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निर्वाण</span>
+    <span class="word-iast">nirvāṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (nirvāṇa-anuśāsana)</span><span class="bl-mr lang-mr">समास घटक (nirvāṇa-anuśāsana)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: निर्वाणानुशासनम्</span><span class="bl-mr lang-mr">या खण्डात: निर्वाणानुशासनम्</span></div>
+  <p class="word-meaning lang-en">nirvāṇa, final release — the teaching of the seedless state</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निर्वाण, अंतिम मुक्ती — निर्बीज अवस्थेचे शिक्षण</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुशासनम्</span>
+    <span class="word-iast">anuśāsanam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n.</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: वेदानुशासनम्</span><span class="bl-mr lang-mr">या खण्डात: वेदानुशासनम्</span></div>
+  <p class="word-meaning lang-en">instruction, exposition</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनुशासन, उपदेश</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वेद</span>
+    <span class="word-iast">veda</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (veda-anuśāsana)</span><span class="bl-mr lang-mr">समास घटक (veda-anuśāsana)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: वेदानुशासनम्</span><span class="bl-mr lang-mr">या खण्डात: वेदानुशासनम्</span></div>
+  <p class="word-meaning lang-en">the Veda (in the refrain &#x27;instruction of the Vedas&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेद (वेदानुशासन या समासात)</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Khaṇḍa 9 asked where everything dissolves; Raikva now asks where everything rests, and the Vyākhyā notes the shift of emphasis from dissolution (apyaya) to support (pratiṣṭhā). The chain starts at Rasātala precisely because there is no world below it — a supportless support would leave the insentient world hanging on nothing — and climbs world by world: each loka is woven warp-wise and woof-wise, like the lengthwise and crosswise threads of a cloth, into the next. At the top the regress ends not in another world but in the Self: all worlds are woven in Ātman, which is Brahman, as beads are strung on a thread, because Brahman alone has no further support outside itself. The fruit matches khaṇḍa 9&#x27;s: who knows these worlds as resting in the Self becomes the Self alone — when the supported is known to rest in one&#x27;s own being, the very distinction between support and supported falls away.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>नवव्या खंडात सर्व काही कशात विलीन होते असे विचारले होते; आता रैक्व विचारतो की सर्व काही कशात प्रतिष्ठित आहे, आणि व्याख्या हा भर विलयाकडून (अप्यय) आधाराकडे (प्रतिष्ठा) सरकल्याचे नोंदवते. साखळी रसातलापासूनच सुरू होते, कारण त्याखाली दुसरा लोक नाही — आधारहीन आधारावर जड जग लटकत राहील — आणि लोकामागून लोक चढत जाते: प्रत्येक लोक पुढच्या लोकात वस्त्रातील ताणा-बाण्याच्या धाग्यांप्रमाणे ओतप्रोत विणलेला आहे. शेवटी ही परंपरा दुसऱ्या लोकात नव्हे, तर आत्म्यात संपते: सर्व लोक आत्म्यात — म्हणजेच ब्रह्मात — दोऱ्यात ओवलेल्या मण्यांप्रमाणे विणलेले आहेत, कारण ब्रह्मालाच स्वतःबाहेर दुसरा आधार नाही. फळ नवव्या खंडाप्रमाणेच आहे: हे लोक आत्म्यात प्रतिष्ठित आहेत असे जो जाणतो तो आत्माच होतो — ज्याला आधार दिला जातो तो आपल्याच अस्तित्वात प्रतिष्ठित आहे हे कळल्यावर आधार आणि आधेय हा भेदच गळून पडतो.</p></div>
+
+
+
+
+<div class="pagenav"><a href="khanda-9.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Khaṇḍa 9</span><span class="bl-mr lang-mr">खण्ड 9</span></div></a><a class="next" href="khanda-11.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Khaṇḍa 11</span><span class="bl-mr lang-mr">खण्ड 11</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Subāla Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">सुबाल उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'subala-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

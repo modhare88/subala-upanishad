@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Khaṇḍa 16 — Subāla Upaniṣad: “सौबालबीजब्रह्मोपनिषन्नाप्रशान्ताय दातव्या नापुत्राय नाशिष्याय नासंवत्सररात्रोषिताय…” — English and Marathi translation, word-by-word analysis and commentary. Subāla Upaniṣad Study.">
+<title>Khaṇḍa 16 — Subāla Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Subāla Upaniṣad Study</span><span class="bl-mr lang-mr">सुबाल उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Subāla</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Adhyāya 5 — Practice, the Final Dissolution and the Close</span><span class="bl-mr lang-mr">अध्याय 5 — साधना, अंतिम लय आणि समारोप</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Khaṇḍa 16</span><span class="bl-mr lang-mr">खण्ड 16</span></span>
+</div>
+<h1><span class="bl-en lang-en">Khaṇḍa 16</span><span class="bl-mr lang-mr">खण्ड 16</span></h1>
+<p class="meta"><span class="bl-en lang-en">Adhyāya 5 · पञ्चमोऽध्यायः — अन्नम् आचारः अन्तिमलयश्च · Khaṇḍa 16 of 16</span><span class="bl-mr lang-mr">अध्याय 5 · पञ्चमोऽध्यायः — अन्नम् आचारः अन्तिमलयश्च · खण्ड 16 / 16</span></p>
+<div class="pillrow"><span class="chandas"><span class="lang-mr">गद्य &mdash; 1 वाक्ये</span><span class="lang-sep"> &middot; </span><span class="lang-en">Form &middot; gadya (prose) &mdash; 1 sentence</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">सौबालबीजब्रह्मोपनिषन्नाप्रशान्ताय दातव्या नापुत्राय नाशिष्याय नासंवत्सररात्रोषिताय नापरिज्ञातकुलशीलाय दातव्या नैव च प्रवक्तव्या । यस्य देवे परा भक्तिर्यथा देवे तथा गुरौ । तस्यैते कथिता ह्यर्थाः प्रकाशन्ते महात्मन इत्येतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनम् ॥</div>
+  <div class="verse-iast">saubālabījabrahmopaniṣannāpraśāntāya dātavyā nāputrāya nāśiṣyāya nāsaṃvatsararātroṣitāya nāparijñātakulaśīlāya dātavyā naiva ca pravaktavyā । yasya deve parā bhaktiryathā deve tathā gurau । tasyaite kathitā hyarthāḥ prakāśante mahātmana ityetannirvāṇānuśāsanamiti vedānuśāsanamiti vedānuśāsanam ॥</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">१६.१ सौबाल-बीज-ब्रह्म-उपनिषत् न अप्रशान्ताय दातव्या न अपुत्राय न अशिष्याय न असंवत्सर-रात्र-उषिताय न अपरिज्ञात-कुल-शीलाय दातव्या न एव च प्रवक्तव्या । यस्य देवे परा भक्तिः यथा देवे तथा गुरौ । तस्य एते कथिताः हि अर्थाः प्रकाशन्ते महा-आत्मनः इति एतत् निर्वाण-अनुशासनम् इति वेद-अनुशासनम् इति वेद-अनुशासनम् ॥</div><div class="vig-iast">16.1 saubāla-bīja-brahma-upaniṣat na apraśāntāya dātavyā na aputrāya na aśiṣyāya na asaṃvatsara-rātra-uṣitāya na aparijñāta-kula-śīlāya dātavyā na eva ca pravaktavyā । yasya deve parā bhaktiḥ yathā deve tathā gurau । tasya ete kathitāḥ hi arthāḥ prakāśante mahā-ātmanaḥ iti etat nirvāṇa-anuśāsanam iti veda-anuśāsanam iti veda-anuśāsanam ॥</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">सौबाल-बीज-ब्रह्म-उपनिषत् न अप्रशान्ताय दातव्या, न अपुत्राय, न अशिष्याय, न असंवत्सर-रात्र-उषिताय, न अपरिज्ञात-कुल-शीलाय दातव्या, न एव च प्रवक्तव्या । यस्य देवे परा भक्तिः, यथा देवे तथा गुरौ, तस्य एते कथिताः हि अर्थाः महा-आत्मनः प्रकाशन्ते । एतत् निर्वाण-अनुशासनम् इति, वेद-अनुशासनम् इति, वेद-अनुशासनम् ।</div><div class="vig-iast">saubāla-bīja-brahma-upaniṣat na apraśāntāya dātavyā, na aputrāya, na aśiṣyāya, na asaṃvatsara-rātra-uṣitāya, na aparijñāta-kula-śīlāya dātavyā, na eva ca pravaktavyā | yasya deve parā bhaktiḥ, yathā deve tathā gurau, tasya ete kathitāḥ hi arthāḥ mahā-ātmanaḥ prakāśante | etat nirvāṇa-anuśāsanam iti, veda-anuśāsanam iti, veda-anuśāsanam |</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>&quot;This Subāla-Bīja-Brahma-Upanishaḍ should neither be given out nor taught to one who has not controlled his passions, who has no sons, who has not gone to a Guru, and having become his disciple has not resided with him for a year, and whose family and conduct are not known. These doctrines should be taught to him who has supreme devotion to the Lord and as much to his Guru. Then these truths shine in his great soul. Thus is the exposition of Nirvāṇa; thus is the exposition of the Veḍas; yea, thus is the exposition of the Veḍas.&quot;</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ही सौबाल-बीज-ब्रह्म-उपनिषद् ज्याचे विकार शांत झालेले नाहीत त्याला देऊ नये; पुत्र नसलेल्याला, शिष्य नसलेल्याला, वर्षभर रात्री (गुरूजवळ) राहिलेला नाही त्याला, ज्याचे कुळ व शील माहीत नाही त्याला देऊ नये; आणि (ती) सांगूही नये. ज्याची देवावर परम भक्ती आहे — जशी देवावर तशी गुरूवर — त्याला सांगितलेले हे अर्थ महात्म्याच्या आत्म्यात प्रकाशतात. हे निर्वाणाचे अनुशासन आहे; हे वेदांचे अनुशासन आहे; हे वेदांचे अनुशासन आहे.</p></div></div>
+</div>
+
+<h2>उपनिषद्ब्रह्मयोगिव्याख्या &middot; Upaniṣadbrahmayogin's Vyākhyā</h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the commentary in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत भाष्य</span></div>
+  <div class="deva"><p>षोडशः खण्डः
+दशमानुशासनम्—ब्रह्मविद्यासंप्रदानम्
+ब्रह्मविद्यासंप्रदानविधिः—
+सौबालबीजं ब्रह्मोपनिषन्नापुत्राय नाशिष्याय नाप्रशान्ताय दातव्या नापसंवत्सररात्रोषिताय दातव्या नापरिज्ञातकुलशीलाय च नैव प्रवक्तव्या ।</p><p>यस्य देवे परा भक्तिर्यथा देवे तथा गुरौ । तस्यैते कथिता ह्यर्थाः प्रकाशन्ते महात्मनः ॥ इत्येतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनम् ॥ १ ॥
+ब्रह्मविद्यासंप्रदायप्रकटनपूर्वकं सुबालरहस्यमुपसंहरति—सौबालेति । सुबालसम्बन्धि सौबालं बीजं यस्य निर्बीजब्रह्मविद्येयं सौबालबीजं ब्रह्मोपनिषत् तत् नापुत्राय नाप्रशान्ताय दातव्या इत्यादि । तथा यस्य देवे परा भक्तिः इति मन्त्रोऽयं श्वेताश्वतरसमाप्तौ व्याख्यातः । इत्येतन्निर्वाणानुशासनमित्याद्युक्तार्थम् ॥ १ ॥
+इति षोडशः खण्डः</p><p>श्रीवासुदेवेन्द्रशिष्योपनिषद्ब्रह्मयोगिना लिखिता सुबालोपनिषद्व्याख्या जयताच्चिरम् । सुबालोपनिषद्व्याख्याग्रन्थसङ्ख्या पञ्चचत्वारिंशदधिकशतानां पञ्च विश्रुता ॥
+इति श्रीमदीशाद्यष्टोत्तरशतोपनिषच्छास्त्रविवरणे त्रिंशत्सङ्ख्यापूरकं सुबालोपनिषद्विवरणं सम्पूर्णम् ॥</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>The Sixteenth Khaṇḍa. The Tenth Instruction — the imparting of the knowledge of Brahman. The rule for imparting the knowledge of Brahman — “The Brahman-Upaniṣad whose seed is the Saubāla [teaching] is not to be given to one who is not a son, not to one who is not a disciple, not to one who is not tranquil; it is not to be given to one who has not stayed [with the teacher] for a year and a night; and it is never to be proclaimed to one whose family and conduct are not known.</p><p>“For him who has supreme devotion towards God, and as towards God so towards the guru — for that great soul, these matters, when spoken, shine forth.” This is the instruction of nirvāṇa, the instruction of the Veda, the instruction of the Veda. (1)” Preceded by the revealing of the tradition of the knowledge of Brahman, it concludes the secret of Subāla — [with the word] “Saubāla”. This knowledge of seedless Brahman, whose seed — connected with Subāla — is the Saubāla, is the “Saubāla-seeded Brahman-Upaniṣad”; that “is not to be given to one who is not a son, not to one who is not tranquil”, and so on. And the mantra “For him who has supreme devotion towards God…” has been commented upon at the conclusion of the Śvetāśvatara. “This is the instruction of nirvāṇa…” and so on — the meaning has been stated. (1) Here ends the Sixteenth Khaṇḍa.</p><p>May the commentary on the Subāla Upaniṣad, written by Upaniṣadbrahmayogin, the disciple of Śrī Vāsudevendra, long triumph. The grantha-count of the commentary on the Subāla Upaniṣad is well known as five hundreds increased by forty-five. Thus, in the exposition of the śāstra of the one hundred and eight Upaniṣads beginning with the Īśā, the exposition of the Subāla Upaniṣad, which completes the number thirty, is complete.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सोळावा खण्ड. दहावे अनुशासन — ब्रह्मविद्येचे संप्रदान. ब्रह्मविद्येच्या संप्रदानाची विधी — “सौबाल [शिकवण] बीज असलेली ब्रह्मोपनिषद् पुत्र नसलेल्याला देऊ नये, शिष्य नसलेल्याला देऊ नये, प्रशांत नसलेल्याला देऊ नये; वर्ष व रात्र [गुरूजवळ] राहिलेला नसलेल्याला देऊ नये; आणि ज्याचे कुळ व शील माहीत नाही त्याला तर कधीही सांगू नये.</p><p>“ज्याची देवावर परम भक्ती आहे, आणि जशी देवावर तशी गुरूवरही — त्या महात्म्याला, हे अर्थ सांगितले असता, प्रकाशतात.” हेच निर्वाणाचे अनुशासन, वेदाचे अनुशासन, वेदाचे अनुशासन. (1)” ब्रह्मविद्येच्या संप्रदायाच्या प्रकटनाने युक्त, ते सुबालाचे रहस्य उपसंहृत करते — “सौबाल” [या शब्दाने]. जिचे बीज — सुबालाशी संबंधित — सौबाल आहे, अशी ही निर्बीज ब्रह्मविद्या म्हणजे “सौबालबीज ब्रह्मोपनिषद्”; ती “पुत्र नसलेल्याला, प्रशांत नसलेल्याला देऊ नये” इत्यादी. आणि “ज्याची देवावर परम भक्ती आहे…” हा मंत्र श्वेताश्वतराच्या समाप्तीत व्याख्याला गेला आहे. “हेच निर्वाणाचे अनुशासन…” इत्यादी — अर्थ सांगितला आहे. (1) इथे सोळावा खण्ड संपतो.</p><p>श्रीवासुदेवेंद्रांचे शिष्य उपनिषद्ब्रह्मयोगी यांनी लिहिलेली सुबालोपनिषदाची व्याख्या चिरकाल जयवंत होवो. सुबालोपनिषदाच्या व्याख्येची ग्रंथसंख्या पंचेचाळीसने वाढलेली पाच शते म्हणून विश्रुत आहे. अशाप्रकारे, ईशेपासून सुरू होणाऱ्या एकशे आठ उपनिषदांच्या शास्त्राच्या विवरणात, तीस ही संख्या पूर्ण करणारे सुबालोपनिषदाचे विवरण संपूर्ण झाले.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सौबाल</span>
+    <span class="word-iast">saubāla</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (saubāla-bīja-brahma-upaniṣat)</span><span class="bl-mr lang-mr">समास घटक (saubāla-bīja-brahma-upaniṣat)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: सौबालबीजब्रह्मोपनिषन्नाप्रशान्ताय</span><span class="bl-mr lang-mr">या खण्डात: सौबालबीजब्रह्मोपनिषन्नाप्रशान्ताय</span></div>
+  <p class="word-meaning lang-en">relating to Subāla</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सुबालासंबंधी, सौबाल</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बीज</span>
+    <span class="word-iast">bīja</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (saubāla-bīja-brahma-upaniṣat)</span><span class="bl-mr lang-mr">समास घटक (saubāla-bīja-brahma-upaniṣat)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: सौबालबीजब्रह्मोपनिषन्नाप्रशान्ताय</span><span class="bl-mr lang-mr">या खण्डात: सौबालबीजब्रह्मोपनिषन्नाप्रशान्ताय</span></div>
+  <p class="word-meaning lang-en">seed — the source from which the seedless Brahman-knowledge springs</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बीज — निर्बीज ब्रह्मविद्येचा उगम</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्म</span>
+    <span class="word-iast">brahma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (saubāla-bīja-brahma-upaniṣat)</span><span class="bl-mr lang-mr">समास घटक (saubāla-bīja-brahma-upaniṣat)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: सौबालबीजब्रह्मोपनिषन्नाप्रशान्ताय</span><span class="bl-mr lang-mr">या खण्डात: सौबालबीजब्रह्मोपनिषन्नाप्रशान्ताय</span></div>
+  <p class="word-meaning lang-en">Brahman</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्म</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उपनिषत्</span>
+    <span class="word-iast">upaniṣat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. f.</span><span class="bl-mr lang-mr">प्रथमा एकवचन स्त्रीलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: सौबालबीजब्रह्मोपनिषन्नाप्रशान्ताय</span><span class="bl-mr lang-mr">या खण्डात: सौबालबीजब्रह्मोपनिषन्नाप्रशान्ताय</span></div>
+  <p class="word-meaning lang-en">an Upaniṣad, the secret teaching</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उपनिषद्, रहस्यविद्या</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: सौबालबीजब्रह्मोपनिषन्नाप्रशान्ताय</span><span class="bl-mr lang-mr">या खण्डात: सौबालबीजब्रह्मोपनिषन्नाप्रशान्ताय</span></div>
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही, न</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अप्रशान्ताय</span>
+    <span class="word-iast">apraśāntāya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">dat. sg. m. (a-praśānta)</span><span class="bl-mr lang-mr">चतुर्थी एकवचन पुल्लिंगी (a-praśānta)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: सौबालबीजब्रह्मोपनिषन्नाप्रशान्ताय</span><span class="bl-mr lang-mr">या खण्डात: सौबालबीजब्रह्मोपनिषन्नाप्रशान्ताय</span></div>
+  <p class="word-meaning lang-en">to one who is not calmed, whose passions are unsubdued</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याचे विकार शांत झालेले नाहीत त्याला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दातव्या</span>
+    <span class="word-iast">dātavyā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. f. (gerundive of √dā)</span><span class="bl-mr lang-mr">प्रथमा एकवचन स्त्रीलिंगी (विध्यर्थी कृदंत √dā चे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: दातव्या</span><span class="bl-mr lang-mr">या खण्डात: दातव्या</span></div>
+  <p class="word-meaning lang-en">to be given</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>द्यावयाची, द्यावी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपुत्राय</span>
+    <span class="word-iast">aputrāya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">dat. sg. m. (a-putra)</span><span class="bl-mr lang-mr">चतुर्थी एकवचन पुल्लिंगी (a-putra)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: नापुत्राय</span><span class="bl-mr lang-mr">या खण्डात: नापुत्राय</span></div>
+  <p class="word-meaning lang-en">to one who is not a son, who has no son</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुत्र नसलेल्याला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अशिष्याय</span>
+    <span class="word-iast">aśiṣyāya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">dat. sg. m. (a-śiṣya)</span><span class="bl-mr lang-mr">चतुर्थी एकवचन पुल्लिंगी (a-śiṣya)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: नाशिष्याय</span><span class="bl-mr lang-mr">या खण्डात: नाशिष्याय</span></div>
+  <p class="word-meaning lang-en">to one who is not a disciple</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिष्य नसलेल्याला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">असंवत्सर</span>
+    <span class="word-iast">asaṃvatsara</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (asaṃvatsara-rātra-uṣita)</span><span class="bl-mr lang-mr">समास घटक (asaṃvatsara-rātra-uṣita)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: नासंवत्सररात्रोषिताय</span><span class="bl-mr lang-mr">या खण्डात: नासंवत्सररात्रोषिताय</span></div>
+  <p class="word-meaning lang-en">not (for) a year</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वर्षभर नाही</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रात्र</span>
+    <span class="word-iast">rātra</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (asaṃvatsara-rātra-uṣita)</span><span class="bl-mr lang-mr">समास घटक (asaṃvatsara-rātra-uṣita)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: नासंवत्सररात्रोषिताय</span><span class="bl-mr lang-mr">या खण्डात: नासंवत्सररात्रोषिताय</span></div>
+  <p class="word-meaning lang-en">a night, nights</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रात्र, रात्री</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उषिताय</span>
+    <span class="word-iast">uṣitāya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">dat. sg. m. (ppp. of √vas)</span><span class="bl-mr lang-mr">चतुर्थी एकवचन पुल्लिंगी (भूतकालवाचक कर्मणि कृदंत √vas चे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: नासंवत्सररात्रोषिताय</span><span class="bl-mr lang-mr">या खण्डात: नासंवत्सररात्रोषिताय</span></div>
+  <p class="word-meaning lang-en">to one who has (not) dwelt, resided</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राहिलेला (नाही) त्याला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपरिज्ञात</span>
+    <span class="word-iast">aparijñāta</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (aparijñāta-kula-śīla)</span><span class="bl-mr lang-mr">समास घटक (aparijñāta-kula-śīla)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: नापरिज्ञातकुलशीलाय</span><span class="bl-mr lang-mr">या खण्डात: नापरिज्ञातकुलशीलाय</span></div>
+  <p class="word-meaning lang-en">not known, unascertained</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माहीत नसलेले</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कुल</span>
+    <span class="word-iast">kula</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (aparijñāta-kula-śīla)</span><span class="bl-mr lang-mr">समास घटक (aparijñāta-kula-śīla)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: नापरिज्ञातकुलशीलाय</span><span class="bl-mr lang-mr">या खण्डात: नापरिज्ञातकुलशीलाय</span></div>
+  <p class="word-meaning lang-en">family, lineage</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कुळ, वंश</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शीलाय</span>
+    <span class="word-iast">śīlāya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">dat. sg. n.</span><span class="bl-mr lang-mr">चतुर्थी एकवचन नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: नापरिज्ञातकुलशीलाय</span><span class="bl-mr lang-mr">या खण्डात: नापरिज्ञातकुलशीलाय</span></div>
+  <p class="word-meaning lang-en">to (one whose) conduct (is unknown)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याचे शील (माहीत नाही) त्याला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: नैव</span><span class="bl-mr lang-mr">या खण्डात: नैव</span></div>
+  <p class="word-meaning lang-en">indeed, at all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च, मुळीच</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: च</span><span class="bl-mr lang-mr">या खण्डात: च</span></div>
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रवक्तव्या</span>
+    <span class="word-iast">pravaktavyā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. f. (gerundive of pra-√vac)</span><span class="bl-mr lang-mr">प्रथमा एकवचन स्त्रीलिंगी (विध्यर्थी कृदंत pra-√vac चे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: प्रवक्तव्या</span><span class="bl-mr lang-mr">या खण्डात: प्रवक्तव्या</span></div>
+  <p class="word-meaning lang-en">to be expounded, to be taught</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सांगावयाची, शिकवावयाची</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यस्य</span>
+    <span class="word-iast">yasya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">gen. sg. (pron. yad)</span><span class="bl-mr lang-mr">षष्ठी एकवचन (सर्वनाम yad)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: यस्य</span><span class="bl-mr lang-mr">या खण्डात: यस्य</span></div>
+  <p class="word-meaning lang-en">whose, of whom</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याची, ज्याला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देवे</span>
+    <span class="word-iast">deve</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. sg. m.</span><span class="bl-mr lang-mr">सप्तमी एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: देवे</span><span class="bl-mr lang-mr">या खण्डात: देवे</span></div>
+  <p class="word-meaning lang-en">in God, toward the Deity</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवावर, देवात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परा</span>
+    <span class="word-iast">parā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. f.</span><span class="bl-mr lang-mr">प्रथमा एकवचन स्त्रीलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: परा</span><span class="bl-mr lang-mr">या खण्डात: परा</span></div>
+  <p class="word-meaning lang-en">supreme, highest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परम, सर्वोच्च</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भक्तिः</span>
+    <span class="word-iast">bhaktiḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. f.</span><span class="bl-mr lang-mr">प्रथमा एकवचन स्त्रीलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: भक्तिर्यथा</span><span class="bl-mr lang-mr">या खण्डात: भक्तिर्यथा</span></div>
+  <p class="word-meaning lang-en">devotion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भक्ती</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यथा</span>
+    <span class="word-iast">yathā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: भक्तिर्यथा</span><span class="bl-mr lang-mr">या खण्डात: भक्तिर्यथा</span></div>
+  <p class="word-meaning lang-en">as, just as</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जशी, ज्याप्रमाणे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तथा</span>
+    <span class="word-iast">tathā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: तथा</span><span class="bl-mr lang-mr">या खण्डात: तथा</span></div>
+  <p class="word-meaning lang-en">so, in the same way</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तशी, त्याप्रमाणे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गुरौ</span>
+    <span class="word-iast">gurau</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. sg. m.</span><span class="bl-mr lang-mr">सप्तमी एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: गुरौ</span><span class="bl-mr lang-mr">या खण्डात: गुरौ</span></div>
+  <p class="word-meaning lang-en">in the guru, toward the teacher</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरूवर, गुरूत</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तस्य</span>
+    <span class="word-iast">tasya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">gen. sg. (pron. tad)</span><span class="bl-mr lang-mr">षष्ठी एकवचन (सर्वनाम tad)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: तस्यैते</span><span class="bl-mr lang-mr">या खण्डात: तस्यैते</span></div>
+  <p class="word-meaning lang-en">of him, to him</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला, त्याचे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एते</span>
+    <span class="word-iast">ete</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. m. (pron. etad)</span><span class="bl-mr lang-mr">प्रथमा अनेकवचन पुल्लिंगी (सर्वनाम etad)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: तस्यैते</span><span class="bl-mr lang-mr">या खण्डात: तस्यैते</span></div>
+  <p class="word-meaning lang-en">these</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कथिताः</span>
+    <span class="word-iast">kathitāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. m. (ppp. of √kath)</span><span class="bl-mr lang-mr">प्रथमा अनेकवचन पुल्लिंगी (भूतकालवाचक कर्मणि कृदंत √kath चे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: कथिता</span><span class="bl-mr lang-mr">या खण्डात: कथिता</span></div>
+  <p class="word-meaning lang-en">told, taught</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सांगितलेले</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हि</span>
+    <span class="word-iast">hi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: ह्यर्थाः</span><span class="bl-mr lang-mr">या खण्डात: ह्यर्थाः</span></div>
+  <p class="word-meaning lang-en">indeed, for</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर, च</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्थाः</span>
+    <span class="word-iast">arthāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. m.</span><span class="bl-mr lang-mr">प्रथमा अनेकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: ह्यर्थाः</span><span class="bl-mr lang-mr">या खण्डात: ह्यर्थाः</span></div>
+  <p class="word-meaning lang-en">truths, meanings, doctrines</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अर्थ, तत्त्वे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रकाशन्ते</span>
+    <span class="word-iast">prakāśante</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, 3rd pl. pres. Ātm. (pra-√kāś)</span><span class="bl-mr lang-mr">क्रियापद, तृतीय पुरुष अनेकवचन वर्तमानकाळ आत्मनेपद (pra-√kāś)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: प्रकाशन्ते</span><span class="bl-mr lang-mr">या खण्डात: प्रकाशन्ते</span></div>
+  <p class="word-meaning lang-en">they shine forth, are revealed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते प्रकाशतात, प्रकट होतात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महा</span>
+    <span class="word-iast">mahā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (mahā-ātman)</span><span class="bl-mr lang-mr">समास घटक (mahā-ātman)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: महात्मन</span><span class="bl-mr lang-mr">या खण्डात: महात्मन</span></div>
+  <p class="word-meaning lang-en">great</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महान</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मनः</span>
+    <span class="word-iast">ātmanaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">gen. sg. m.</span><span class="bl-mr lang-mr">षष्ठी एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: महात्मन</span><span class="bl-mr lang-mr">या खण्डात: महात्मन</span></div>
+  <p class="word-meaning lang-en">of the Self, of the soul</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्याचे, (महात्म्याच्या) आत्म्यात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: इत्येतन्निर्वाणानुशासनमिति</span><span class="bl-mr lang-mr">या खण्डात: इत्येतन्निर्वाणानुशासनमिति</span></div>
+  <p class="word-meaning lang-en">thus — closing the statement</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे — कथनाचा शेवट</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एतत्</span>
+    <span class="word-iast">etat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. (pron. etad)</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी (सर्वनाम etad)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: इत्येतन्निर्वाणानुशासनमिति</span><span class="bl-mr lang-mr">या खण्डात: इत्येतन्निर्वाणानुशासनमिति</span></div>
+  <p class="word-meaning lang-en">this</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निर्वाण</span>
+    <span class="word-iast">nirvāṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (nirvāṇa-anuśāsana)</span><span class="bl-mr lang-mr">समास घटक (nirvāṇa-anuśāsana)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: इत्येतन्निर्वाणानुशासनमिति</span><span class="bl-mr lang-mr">या खण्डात: इत्येतन्निर्वाणानुशासनमिति</span></div>
+  <p class="word-meaning lang-en">final release, nirvāṇa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निर्वाण, परम मुक्ती</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुशासनम्</span>
+    <span class="word-iast">anuśāsanam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n.</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: इत्येतन्निर्वाणानुशासनमिति</span><span class="bl-mr lang-mr">या खण्डात: इत्येतन्निर्वाणानुशासनमिति</span></div>
+  <p class="word-meaning lang-en">teaching, exposition</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनुशासन, उपदेश</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वेद</span>
+    <span class="word-iast">veda</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (veda-anuśāsana)</span><span class="bl-mr lang-mr">समास घटक (veda-anuśāsana)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: वेदानुशासनमिति</span><span class="bl-mr lang-mr">या खण्डात: वेदानुशासनमिति</span></div>
+  <p class="word-meaning lang-en">the Veda</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेद</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The tenth and last anuśāsana closes the whole teaching with the rule for handing it on — the Vyākhyā calls it the procedure for the transmission of Brahman-knowledge (brahmavidyā-sampradāna-vidhi). The Upaniṣad names itself in its own colophon phrase: the Saubāla-bīja-Brahma-Upaniṣad, which the commentator unpacks as the knowledge of the seedless Brahman that has Subāla as its seed. A seed is not scattered on unprepared ground: the teaching is not to be given — not even spoken — to one whose passions are not calmed, to one who is not a son and disciple, to one who has not lived a full year with the teacher, or to one whose family and conduct are unknown. The positive condition is then stated in the celebrated verse that also closes the Śvetāśvatara Upaniṣad — the Vyākhyā notes it as already expounded there and does not gloss it again: for the great soul who has supreme devotion to God, and devotion to the guru equal to that for God, these truths, once told, shine forth of themselves. With that, the nirvāṇa refrain seals all ten anuśāsanas. The Vyākhyā segment on this page ends with the commentator&#x27;s own colophon, in which Upaniṣadbrahmayogin names himself as the disciple of Śrī Vāsudevendra and marks this as the thirtieth exposition of his series on the 108 Upaniṣads.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दहावे व शेवटचे अनुशासन संपूर्ण उपदेशाचा शेवट त्याच्या संप्रदानाच्या नियमाने करते — व्याख्या याला ब्रह्मविद्या-संप्रदान-विधी म्हणते. उपनिषद स्वतःचे नाव स्वतःच्या समाप्नी-वाक्यात देते: सौबाल-बीज-ब्रह्म-उपनिषद्, ज्याचा अर्थ टीकाकार असा उलगडतो — निर्बीज ब्रह्माची विद्या, जिला सुबाला हे बीज आहे. बीज तयार नसलेल्या जमिनीत पेरले जात नाही: ज्याचे विकार शांत झालेले नाहीत त्याला, पुत्र व शिष्य नसलेल्याला, गुरूजवळ पूर्ण वर्ष राहिलेला नाही त्याला, किंवा ज्याचे कुळ व शील माहीत नाही त्याला हा उपदेश देऊ नये — सांगूही नये. सकारात्मक अट मग त्या प्रसिद्ध श्लोकात दिली आहे जो श्वेताश्वतर उपनिषदाचाही शेवट करतो — व्याख्या नोंदवते की तो तेथे आधीच स्पष्ट केला आहे आणि पुन्हा त्याची व्याख्या करत नाही: ज्याची देवावर परम भक्ती आहे, आणि देवावर जशी तशीच गुरूवर भक्ती आहे, अशा महात्म्याला सांगितलेले हे अर्थ स्वतःहून प्रकाशतात. याबरोबर निर्वाण-पुनरुक्ती दहाही अनुशासनांवर शिक्कामोर्तब करते. या पानावरील व्याख्या-खंड टीकाकाराच्या स्वतःच्या समाप्नीने संपतो, ज्यात उपनिषद्ब्रह्मयोगी स्वतःला श्री वासुदेवेंद्रांचे शिष्य म्हणून नाव देतो आणि हे विवरण 108 उपनिषदांवरील त्याच्या मालिकेतील तिसावे असल्याचे नोंदवतो.</p></div>
+
+
+<div class="recnote"><b><span class="bl-en lang-en">Textual note.</span><span class="bl-mr lang-mr">पाठविषयक टीप.</span></b> <span class="bl-en lang-en">The paragraph closing this khaṇḍa’s Vyākhyā is the commentator’s colophon: the authorship verse naming Upaniṣadbrahmayogin as Śrī Vāsudevendra’s disciple, the grantha-count line (transcribed as read; its exact numerical construal is unresolved), and the series colophon marking this the thirtieth vivaraṇa of the volume.</span><span class="bl-mr lang-mr">या खंडाच्या व्याख्येचा शेवटचा परिच्छेद भाष्यकाराचे समाप्तिवाक्य आहे: उपनिषद्ब्रह्मयोगी हे श्रीवासुदेवेंद्रांचे शिष्य असल्याचा कर्तृत्व-श्लोक, ग्रंथसंख्या-ओळ (वाचल्याप्रमाणे लिप्यंतर; तिचा नेमका संख्यार्थ अनिर्णीत), आणि हे या खंडातील तिसावे विवरण असल्याचे सांगणारे मालिका-समाप्तिवाक्य.</span></div>
+
+<div class="pagenav"><a href="khanda-15.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Khaṇḍa 15</span><span class="bl-mr lang-mr">खण्ड 15</span></div></a><a class="next" href="index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Subāla index</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Subāla Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">सुबाल उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'subala-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

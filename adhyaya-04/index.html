@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 4 — Raikva&#x27;s Questions — Subāla Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Subāla Upaniṣad Study</span><span class="bl-mr lang-mr">सुबाल उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Subāla</span><span class="bl-mr lang-mr">सुबाल</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 4 — Raikva&#x27;s Questions</span><span class="bl-mr lang-mr">अध्याय 4 — रैक्वाचे प्रश्न</span></span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 4 — Raikva&#x27;s Questions</span><span class="bl-mr lang-mr">अध्याय 4 — रैक्वाचे प्रश्न</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">चतुर्थोऽध्यायः — रैक्वप्रश्नाः</div>
+<p class="meta"><span class="bl-en lang-en">The strongest break in the work: a named questioner steps forward — 'then Raikva asked him' — and puts three questions in three khaṇḍas: in whom does everything dissolve, where do all things rest, and what is the Self's seat and how does it leave the body · Khaṇḍas 9–11 · an editorial grouping of this library · 3 khaṇḍas</span><span class="bl-mr lang-mr">ग्रंथातील सर्वात ठळक वळण: एक नामांकित प्रश्नकर्ता पुढे येतो — 'मग रैक्वाने त्याला विचारले' — आणि तीन खंडांत तीन प्रश्न करतो: सर्व कशात लीन होते, सर्व वस्तू कोठे विसावतात, आणि आत्म्याचे स्थान कोणते व तो शरीर कसे सोडतो · खंड 9–11 · या ग्रंथालयाची संपादकीय विभागणी · 3 खंड</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>Khaṇḍa 9 opens with words the text has not used before: atha hainaṃ raikvaḥ papraccha — &#x27;then Raikva asked him: Revered sir, in whom do all these beings dissolve?&#x27; The teacher is still unnamed, but the dialogue now has a face. The answer is the work&#x27;s longest single construction: sixteen sentences of dissolution, each faculty and element traced stage by stage — the eye into the seen, the seen into its deity, on through breath and mind and intellect — until each series ends in vijñāna, knowledge; and only two of the series, the eye&#x27;s and the citta&#x27;s, run on past knowledge to ānanda and to the fourth state, turīya. Khaṇḍa 10 asks where all things rest, and answers with the worlds strung like warp and weft (otāś ca protāś ca) on what bears them. Khaṇḍa 11 asks what the Self&#x27;s seat is and how the one made of knowledge leaves the body at death: the answer returns to the heart-lotus of khaṇḍa 4 and its four nāḍīs, the roads out of the body — the teaching&#x27;s physiology become its eschatology.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>खंड 9 ग्रंथाने आधी कधीही न वापरलेल्या शब्दांनी उघडतो: अथ हैनं रैक्वः पप्रच्छ — &#x27;मग रैक्वाने त्याला विचारले: भगवन्, ही सर्व भुते कशात लीन होतात?&#x27; गुरू अजूनही अनामिकच आहे, पण संवादाला आता चेहरा मिळाला आहे. उत्तर म्हणजे ग्रंथाची सर्वांत मोठी एकमेव रचना: लयाची सोळा वाक्ये, प्रत्येक वृत्ती व भूत टप्प्याटप्प्याने मागे नेलेले — डोळा दृश्यात, दृश्य त्याच्या देवतेत, पुढे प्राण, मन व बुद्धीतून — प्रत्येक मालिका विज्ञानात, ज्ञानात, संपेपर्यंत; आणि मालिकांपैकी केवळ दोन, डोळ्याची व चित्ताची, ज्ञानाच्या पलीकडे आनंदाकडे व चौथ्या अवस्थेकडे, तुरीयाकडे, पुढे जातात. खंड 10 सर्व गोष्टी कुठे विसावतात असे विचारतो, आणि त्यांना वाहणाऱ्यावर ताणा-बाण्याप्रमाणे (ओताश्च प्रोताश्च) विणलेल्या लोकांनी उत्तर देतो. खंड 11 आत्म्याचे स्थान कोणते व विज्ञानमय मृत्यूसमयी शरीरातून कसा बाहेर पडतो असे विचारतो: उत्तर खंड 4 च्या हृदयकमलाकडे व त्याच्या चार नाड्यांकडे, शरीरातून बाहेर पडण्याच्या वाटांकडे परत येते — उपदेशाचे शरीरशास्त्र त्याचे परलोकशास्त्र बनते.</p></div>
+<ul class="themes lang-en"><li>Raikva named as questioner for the first time: &#x27;then Raikva asked him&#x27; (9, 10, 11)</li><li>The dissolution series: sixteen sentences tracing each faculty stage by stage to vijñāna (9)</li><li>Only the eye and citta series complete the course — to ānanda and turīya (9)</li><li>The worlds strung warp-and-weft on their bearer (10)</li><li>The Self&#x27;s seat and its departure: the heart-lotus and its four nāḍīs (11)</li></ul><ul class="themes lang-mr"><li>रैक्व प्रथमच प्रश्नकर्ता म्हणून नावाने: &#x27;मग रैक्वाने त्याला विचारले&#x27; (9, 10, 11)</li><li>लय-मालिका: प्रत्येक वृत्ती टप्प्याटप्प्याने विज्ञानापर्यंत नेणारी सोळा वाक्ये (9)</li><li>केवळ डोळ्याची व चित्ताची मालिका पूर्ण मार्ग करते — आनंद व तुरीयापर्यंत (9)</li><li>आपल्या वाहकावर ताणा-बाण्याप्रमाणे विणलेले लोक (10)</li><li>आत्म्याचे स्थान व त्याचे निघणे: हृदयकमल व त्याच्या चार नाड्या (11)</li></ul>
+<div class="chanda-block" id="chanda"><h2><span class="bl-en lang-en">Form in this adhyāya</span><span class="bl-mr lang-mr">या अध्यायातील गद्य</span></h2><ul><li><a href="khanda-9.html"><span class="deva">गद्य</span> &middot; Prose (gadya) &middot; 3 khaṇḍas &middot; 19 sentences</a></li></ul><p class="meta"><a href="../chandas.html"><span class="bl-en lang-en">All forms in the Subāla Upaniṣad →</span><span class="bl-mr lang-mr">सुबाल उपनिषदातील सर्व रूपे →</span></a></p></div>
+<h2><span class="bl-en lang-en">Khaṇḍas</span><span class="bl-mr lang-mr">खण्ड</span></h2>
+
+<a class="verse-link" href="khanda-9.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 9</span><span class="bl-mr lang-mr">खण्ड 9</span></span>
+  <span><span class="deva verse-first">अथ हैनं रैक्वः पप्रच्छ भगवन्कस्मिन्सर्वेऽस्तं गच्छन्तीति ॥ तस्मै स होवाच चक्षुरेवाप्येति यच्चक्षुरेवास्तमेति द्रष्टव्यमेवप्येति यो द्रष्टव्यमेवास्तमेत्यादित्यमेवाप्येति य आदित्यमेवास्तमेति विराजमेवाप्येति यो विराजमेवास्तमेति प्राणमेवाप्येति यः प्राणमेवास्तमेति विज्ञानमेवाप्येति यो विज्ञानमेवास्तमेत्यानन्दमेवाप्येति य आनन्दमेवास्तमेति तुरीयमेवाप्येति यस्तुरीयमेवास्तमेति तदमृतमभयमशोकमनन्तनिर्बीजमेवाप्येतीति होवाच ॥ श्रोत्रमेवाप्येति यः श्रोत्रमेवास्तमेति श्रोतव्यमेवाप्येति यः श्रोतव्यमेवास्तमेति दिशमेवाप्येति यो दिशमेवास्तमेति सुदर्शनामेवाप्येति यः सुदर्शनामेवास्तमेत्यपानमेवाप्येति योऽपानमेवास्तमेति विज्ञानमेवाप्येति यो विज्ञानमेवास्तमेति तदमृतमभयमशोकमनन्तनिर्बीजमेवाप्येतीति होवाच ॥ नासमेवाप्येति यो नासामेवास्तमेति घ्रातव्यमेवाप्येति यो घ्रातव्यमेवास्तमेति पृथिविमीवाप्येति यः पृथिवीमेवास्तमेति जितामेवाप्येति यो जितामेवास्तमेति व्यानमेवाप्येति यो व्यानमेवास्तमेति विज्ञानमेवाप्येति तदमृतमभयमशोकमनन्तनिर्बीजमेवाप्येतीति होवाच ॥ जिह्वामेवाप्येति यो जिह्वामेवास्तमेति रसयितव्यमेवाप्येति यो रसयितव्यमेवास्तमेति वरुणमेवाप्येति यो वरुणमेवास्तमेति सौम्यामेवाप्येति यः सौम्यामेवास्तमेत्युदानमेवाप्येति य उदानमेवास्तमेति विज्ञानमेवाप्येति तदमृतमभयमशोकमनन्तनिर्बीजमेवाप्येतीति होवाच ॥ त्वचमेवाप्येति यस्त्वचमेवास्तमेति स्पर्शयितव्यमेवाप्येति यः स्पर्शैतव्यमेवास्तमेति वायुमेवाप्येति यो वायुमेवास्तमेति मोधामेवाप्येति यो मोधामेवास्तमेति समानमेवाप्येति यः समानमेवास्तमेति विज्ञानमेवाप्येति तदमृतमभयमशोकमनन्तनिर्बीजमेवाप्येतीति होवाच ॥ वाचमेवाप्येति यो वाचमेवास्तमेति वक्तव्यमेवाप्येति यो वक्तव्यमेवास्तमेत्यग्निमेवाप्येति योऽग्निमेवास्तमेति कुमारामेवाप्येति यः कुमारामेवास्तमेति वैरम्भमेवाप्येति यो वैरम्भमेवास्तमेति विज्ञानमेवाप्येति तदमृतमभयमशोकमनन्तनिर्बीजमेवाप्येतीति होवाच ॥ हस्तमेवाप्येति यो हस्तमेवास्तमेत्यादातव्यमेवाप्येति य आदातव्यमेवास्तमेतीन्द्रमेवाप्येति य इन्द्रमेवास्तमेत्यमृतामेवाप्येति योऽमृतामेवास्तमेति मुख्यमेवाप्येति यो मुख्यमेवास्तमेति विज्ञानमेवाप्येति तदमृतमभयमशोकमनन्तनिर्बीजमेवाप्येतीति होवाच ॥ पादमेवाप्येति यः पादमेवास्तमेति गन्तव्यमेवाप्येति यो गन्तव्यमेवास्तमेति विष्णुमेवाप्येति यो विष्णुमेवास्तमेति सत्यामेवाप्येति यः सत्यामेवास्तमेत्त्यन्तर्याममेवाप्येति योऽन्तर्याममेवास्तमेति विज्ञानमेवाप्येति तदमृतमभयमशोकमनन्तनिर्बीजमेवाप्येतीति होवाच ॥ पायुमेवाप्येति यः पायुमेवास्तमेति विसर्जयितव्यमेवाप्येति यो विसर्जयितव्यमेवास्तमेति मृत्युमेवाप्येति यो मृत्युमेवास्तमेति मध्यमामेवाप्येति यो मध्यमामेवास्तमेति प्रभञ्जनमेवाप्येति यः प्रभञ्जनमेवास्तमेति विज्ञानमेवाप्येति तदमृतमभयमशोकमनन्तनिर्बीजमेवाप्येतीति होवाच ॥ उपस्थमेवाप्येति य उपस्थमेवास्तमेत्यानन्दयितव्यमेवाप्येति य आनन्दयितव्यमेवास्तमेति प्रजापतिमेवाप्येति यः प्रजापतिमेवास्तमेति नासीरामेवाप्येति यो नासीरामेवास्तमेति कुमारमेवाप्येति यः कुमारमेवास्तमेति विज्ञानमेवाप्येति तदमृतमभयमशोकमनन्तनिर्बीजमेवाप्येतीति होवाच ॥ मन एवाप्येति यो मन एवास्तमेति मन्तव्यमेवाप्येति यो मन्तव्यमेवास्तमेति चन्द्रमेवाप्येति यश्चन्द्रमेवास्तमेति शिशुमेवाप्येति यः शिशुमेवास्तमेति श्येनमेवाप्येति यः श्येनमेवास्तमेति विज्ञानमेवाप्येति तदमृतमभयमशोकमनन्तनिर्बीजमेवाप्येतीति होवाच ॥ बुद्धिमेवाप्येति यो बुद्धिमेवास्तमेति बोद्धव्यमेवाप्येति यो बोद्धव्यमेवास्तमेति ब्रह्माणमेवाप्येति यो ब्रह्माणमेवास्तमेति सूर्यामेवास्तमेति यः सूर्यामेवास्तमेति कृष्णमेवाप्येति यः कृष्णमेवास्तमेति विज्ञानमेवाप्येति तदमृतमभयमशोकमनन्तनिर्बीजमेवाप्येतीति होवाच ॥ अहङ्कारमेवाप्येति योऽहङ्कारमेवास्तमेत्यहङ्कर्तव्यमेवाप्येति योऽहङ्कर्तव्यमेवास्तमेति रुद्रमेवाप्येति यो रुद्रमेवास्तमेत्यसुरामेवाप्येति योऽसुरामेवास्तमेति श्वेतमेवाप्येति यः श्वेतमेवास्तमेति विज्ञानमेवाप्येति तदमृतमभयमशोकमनन्तनिर्बीजमेवाप्येतीति होवाच ॥ चित्तमेवाप्येति यश्चित्तमेवास्तमेति चेतयितव्यमेवाप्येति यश्चेतयितव्यमेवास्तमेति क्षेत्रज्ञमेवाप्येति यः क्षेत्रज्ञमेवास्तमेति भास्वतीमेवाप्येति यो भास्वतीमेवास्तमेति नागमेवाप्येति यो नागमेवास्तमेति विज्ञानमेवाप्येति यो विज्ञानमेवास्तमेत्यानन्दमेवाप्येति य आनन्दमेवास्तमेति तुरीयमेवाप्येति यस्तुरीयमेवास्तमेति तदमृतमभयमशोकमनन्तं निर्बीजमेवाप्येति तदमृतमभयमशोकमनन्तनिर्बीजमेवाप्येतीति होवाच ॥ य एवं निर्बीजं वेद निर्बीज एव स भवति न जायते न म्रियते न मुह्यते न भिद्यते न दह्यते न छिद्यते न कम्पते न कुप्यते सर्वदहनोऽयमात्मेत्याचक्षते नैवमात्मा प्रवचनशतेनापि लभ्यते न बहुश्रुतेन न बुद्धिज्ञानाश्रितेन न मेधया न वेदैर्न यज्ञैर्न तपोभिरुग्रैर्न सांख्यैर्न योगैर्नाश्रमैर्नान्यैरात्मानमुपुलभन्ते प्रवचनेन प्रशंसया व्युत्थानेन तमेतं ब्राह्मणा शुश्रुवांसोऽनूचाना उपलभन्ते शान्तो दान्त उपरतस्तितिक्षुः समाहितो भूत्वात्मन्येवात्मानं पश्यति सर्वस्यात्मा भवति य एवं वेद ॥</span><br><span class="meta">16 sentences</span></span>
+</a>
+<a class="verse-link" href="khanda-10.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 10</span><span class="bl-mr lang-mr">खण्ड 10</span></span>
+  <span><span class="deva verse-first">अथ हैनं रैक्वः पप्रच्छ भगवन्कस्मिन्सर्वे सम्प्रतिष्ठिता भवन्तीति रसातललोकेष्विति होवाच कस्मिन्रसातललोका ओताश्च प्रोताश्चेति भूर्लोकेष्विति होवाच कस्मिन्भूर्लोका ओताश्च प्रोताश्चेति भुवर्लोकेष्विति होवाच कस्मिन्भुवर्लोका ओताश्च प्रोताश्चेति सुवर्लोकेष्विति होवाच कस्मिन्सुवर्लोका ओताश्च प्रोताश्चेति महर्लोकेष्विति होवाच कस्मिन्महर्लोका ओताश्च प्रोताश्चेति जनोलोकेष्विति होवाच कस्मिन् जनोलोका ओताश्च प्रोताश्चेति तपोलोकेष्विति होवाच कस्मिंस्तपोलोका ओताश्च प्रोताश्चेति सत्यलोकेष्विति होवाच कस्मिन्सत्यलोका ओताश्च प्रोताश्चेति प्रजापतिलोकेष्विति होवाच कस्मिन्प्रजापतिलोका ओताश्च प्रोताश्चेति ब्रह्मलोकेष्विति होवाच कस्मिन्ब्रह्मलोका ओताश्च प्रोताश्चेति सर्वलोका आत्मनि ब्रह्मणि मणय इवौताश्च प्रोताश्चेति स होवाचैवमेतान् लोकानात्मनि प्रतिष्ठितान्वेदात्मैव स भवतीत्येतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनम् ॥</span><br><span class="meta">2 sentences</span></span>
+</a>
+<a class="verse-link" href="khanda-11.html">
+  <span class="verse-num"><span class="bl-en lang-en">Khaṇḍa 11</span><span class="bl-mr lang-mr">खण्ड 11</span></span>
+  <span><span class="deva verse-first">अथ हैनं रैक्वः पप्रच्छ भगवन्योऽयं विज्ञानघन उत्क्रामन्स केन कतरद्वाव स्थानमुत्सृज्यापक्रामतीति तस्मै स होवाच हृदयस्थ मध्ये लोहितं मांसपिण्डं यस्मिऽन्स्तद्दहरं पुण्डरीकं कुमुदमिवानेकधा विकसितं तस्य मध्ये समुद्रः समुद्रस्य मध्ये कोशस्तस्मिन्न्नाड्यश्चतस्रो भवन्ति रमारमेच्छाऽपुनर्भवेति तत्र रमा पुण्येन पुण्यं लोकं नयत्यरमा पापेन पापमिच्छया यत्स्मरति तदभिसम्पद्यते अपुनर्भवया कोशं भिनत्ति कोशं भित्त्वा शीर्षकपालं भिनत्ति शीर्षकपालं भित्त्वा पृथिवीं भिनत्ति पृथिवीं भित्त्वापो भिनत्त्यापो भित्त्वा तेजो भिनत्ति तेजो भित्त्वा वायुं भिनत्ति वायुं भित्त्वाकाशं भिनत्त्याकाशं भित्त्वा मनो भिनत्ति मनो भित्त्वा भूतादिं भिनत्ति भूतादिं भित्त्वा महान्तं भिनत्ति महान्तं भित्त्वाव्यक्तं भिनत्त्यव्यक्तं भित्त्वाक्षरं भिनत्त्यक्षरं भित्त्वा मृत्युं भिनत्ति मृत्युर्वै परे देव एकीभवतीति परस्तान्न सन्नासन्न सदसदित्येतन्निर्वाणानुशासनमिति वेदानुशासनमिति वेदानुशासनम् ॥</span><br><span class="meta">1 sentence</span></span>
+</a>
+<div class="pagenav"><a href="../adhyaya-03/index.html"><div class="lbl"><span class="bl-en lang-en">← Previous adhyāya</span><span class="bl-mr lang-mr">← मागील अध्याय</span></div><div><span class="bl-en lang-en">Adhyāya 3 — The Indweller in the Cave</span><span class="bl-mr lang-mr">अध्याय 3 — गुहेतील अंतर्यामी</span></div></a><a class="next" href="../adhyaya-05/index.html"><div class="lbl"><span class="bl-en lang-en">Next adhyāya →</span><span class="bl-mr lang-mr">पुढील अध्याय →</span></div><div><span class="bl-en lang-en">Adhyāya 5 — Practice, the Final Dissolution and the Close</span><span class="bl-mr lang-mr">अध्याय 5 — साधना, अंतिम लय आणि समारोप</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Subāla Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">सुबाल उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'subala-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

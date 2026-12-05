@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Khaṇḍa 12 — Subāla Upaniṣad: “ओं नारायणाद्वा अन्नमागतं पक्वं ब्रह्मलोके महासंवर्तके पुनः पक्वमादित्ये पुनः पक्वं क्रव्यादि पुनः…” — English and Marathi translation, word-by-word analysis and commentary. Subāla Upaniṣad Study.">
+<title>Khaṇḍa 12 — Subāla Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Subāla Upaniṣad Study</span><span class="bl-mr lang-mr">सुबाल उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Subāla</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Adhyāya 5 — Practice, the Final Dissolution and the Close</span><span class="bl-mr lang-mr">अध्याय 5 — साधना, अंतिम लय आणि समारोप</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Khaṇḍa 12</span><span class="bl-mr lang-mr">खण्ड 12</span></span>
+</div>
+<h1><span class="bl-en lang-en">Khaṇḍa 12</span><span class="bl-mr lang-mr">खण्ड 12</span></h1>
+<p class="meta"><span class="bl-en lang-en">Adhyāya 5 · पञ्चमोऽध्यायः — अन्नम् आचारः अन्तिमलयश्च · Khaṇḍa 12 of 16</span><span class="bl-mr lang-mr">अध्याय 5 · पञ्चमोऽध्यायः — अन्नम् आचारः अन्तिमलयश्च · खण्ड 12 / 16</span></p>
+<div class="pillrow"><span class="chandas"><span class="lang-mr">गद्य &mdash; 1 वाक्ये</span><span class="lang-sep"> &middot; </span><span class="lang-en">Form &middot; gadya (prose) &mdash; 1 sentence</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">ओं नारायणाद्वा अन्नमागतं पक्वं ब्रह्मलोके महासंवर्तके पुनः पक्वमादित्ये पुनः पक्वं क्रव्यादि पुनः पक्वं जालकिलक्लिन्नं पर्युषितं पूतमन्नमयाचितमसंक्लृप्तमश्नीयान्न कंचन याचेत ॥</div>
+  <div class="verse-iast">oṃ nārāyaṇādvā annamāgataṃ pakvaṃ brahmaloke mahāsaṃvartake punaḥ pakvamāditye punaḥ pakvaṃ kravyādi punaḥ pakvaṃ jālakilaklinnaṃ paryuṣitaṃ pūtamannamayācitamasaṃklṛptamaśnīyānna kaṃcana yāceta ॥</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">१२.१ ॐ नारायणात् वा अन्नम् आगतम् पक्वम् ब्रह्म-लोके महा-संवर्तके पुनः पक्वम् आदित्ये पुनः पक्वम् क्रव्यादि पुनः पक्वम् जालकिल-क्लिन्नम् पर्युषितम् पूतम् अन्नम् अयाचितम् असंक्लृप्तम् अश्नीयात् न कंचन याचेत ॥</div><div class="vig-iast">12.1 om nārāyaṇāt vā annam āgatam pakvam brahma-loke mahā-saṃvartake punaḥ pakvam āditye punaḥ pakvam kravyādi punaḥ pakvam jālakila-klinnam paryuṣitam pūtam annam ayācitam asaṃklṛptam aśnīyāt na kaṃcana yāceta ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">ॐ नारायणात् वा अन्नम् आगतम् । (तत्) ब्रह्म-लोके महा-संवर्तके पक्वम्, पुनः आदित्ये पक्वम्, पुनः क्रव्यादि पक्वम्, पुनः जालकिल-क्लिन्नम् पर्युषितम् पूतम् (भवति) । अयाचितम् असंक्लृप्तम् अन्नम् अश्नीयात्, कंचन न याचेत ।</div><div class="vig-iast">om nārāyaṇāt vā annam āgatam | (tat) brahma-loke mahā-saṃvartake pakvam, punaḥ āditye pakvam, punaḥ kravyādi pakvam, punaḥ jālakila-klinnam paryuṣitam pūtam (bhavati) | ayācitam asaṃklṛptam annam aśnīyāt, kaṃcana na yāceta |</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>&quot;Anna (food) came from Nārāyaṇa. It was first cooked in Brahmaloka in the Mahā-samvarṭaka fire. Again it was cooked in the sun; again it was cooked in kravyāḍi (lit., the fire that burns raw flesh, etc.); again it was cooked in jwālakīla (the flaming kīla); then it became pure and not stale (or fresh). One should eat whatever has fallen to his lot and without begging; one should never beg any (food).&quot;</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ॐ — अन्न नारायणापासून आले. ते प्रथम ब्रह्मलोकात महासंवर्तक (महाप्रलयाच्या अग्नीत) पचले, पुन्हा आदित्यात (सूर्यात) पचले, पुन्हा क्रव्यादीत पचले, पुन्हा जालकिलक्लिन्न (ज्वालांच्या जाळ्यात भिजलेले), शिळे झालेले, पवित्र झाले. मागून न घेतलेले, स्वतःच्या योजनेने न मिळवलेले अन्न खावे; कोणाकडेही काही मागू नये.</p></div></div>
+</div>
+
+<h2>उपनिषद्ब्रह्मयोगिव्याख्या &middot; Upaniṣadbrahmayogin's Vyākhyā</h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the commentary in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत भाष्य</span></div>
+  <div class="deva"><p>द्वादशः खण्डः
+सप्तमानुशासनम्—समाधिविधिः
+आहारशुद्धिः—
+ॐ नारायणाद्वा अन्नमागतं ब्रह्मलोके महासंवर्तके पुनः आदित्ये पुनः क्रव्यादि पुनः जाठरेण छिन्नं पुनः पयुषितं । पूतमन्नमयाचितमसंकॢप्तमश्नीयान्न कंचन याचेत ॥ १ ॥
+इदं सप्तमानुशासनं पुरोक्तनिर्बीजब्रह्मभावापत्तिसाधनसमाधिप्रकटनाय आरभ्यते । तस्यान्तरङ्गसाधनमादौ आहारशुद्धिमुपदिशति—नारायणादिति । अन्नं नारायणादीश्वरादागतं स्वाविद्यापदतत्कार्यलक्षणं प्रसिद्धात् । ब्रह्मलोके महासंवर्तके महाप्रलयकाले उपसंहृतं , तदहरेन्ते व्युत्पन्नं , सर्वाः प्रजाः ब्रह्मलोकात् अहरहर्ब्रह्मलोकमेतं गच्छन्ति इति श्रुतेः । ब्रह्मलोके कालाग्नौ अपक्वं [पक्वं] भवति । यदागतं तदन्नमादित्ये पुनरहरादावुत्पन्नं पक्वं भवति , कल्याणावसथ्याग्नौ वर्षादिद्वारा परिपक्वं । क्रव्यादि पुनः जाठरेण पक्वं भवति । एवं चतुर्विधपाकोपदेशः । पुनः प्राणिभुक्तं छिन्नं चतुर्विधदिव्यादिव्यसंस्कारवदिदमन्नं प्रसिद्धोदनादिरूपम् (?) । पयुषितं तथा निशि [?] जटाधिवासितमित्युपलक्षणं द्विदोषदुष्टं नाश्नीयात् । यातयामत्वादिदोषविरलं एतादृशमन्नं मुमुक्षुः पूतं अयाचितं यदृच्छया शिष्यजनोपहृतं भगवन्निवेदनतुलसीतीर्थादिमिश्रं तथा असंकॢप्तं ईशादिसङ्कल्परहितं , अपितु माधूकरान्नं , अश्नीयात् गेहे । न कंचनान्नं याचेत तथा यतिः । इयमेव ह्याहारशुद्धिः । चित्तशुद्धौ चित्ते विज्ञानं सम्यग्ज्ञानं तत्त्वज्ञानं जायते । ज्ञानं तच्छुद्धिसापेक्षं</p><p>यस्य यादृशं ज्ञानं सत्त्वशुद्धौ उदेति तादृशं फलमदनुते । आहारशुद्धौ सत्त्वशुद्धिः सत्त्वशुद्धौ ध्रुवा स्मृतिः स्मृतिलम्भे सर्वग्रन्थीनां विप्रमोक्षः इति श्रुतेः । एवं शुद्धान्नभुज्यतेरेव ज्ञानाधिकारो नेतरस्येत्यर्थः ॥ १ ॥
+इति द्वादशः खण्डः</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>The Twelfth Khaṇḍa. The Seventh Instruction — the method of samādhi. Purity of food — “Om. Food, indeed, has come from Nārāyaṇa; in Brahmaloka, at the great dissolution, again; in the sun, again; as the eater of flesh (kravyād) again; cut up by the gastric fire again; [it becomes] stale. One should eat pure food, unbegged, not planned for; one should beg from no one. (1)” This seventh instruction is begun in order to reveal the samādhi that is the means of attaining the state of seedless Brahman spoken of before. At the outset it teaches purity of food, the intimate means thereof — [beginning with the word] “from Nārāyaṇa”. Food is what has come from Nārāyaṇa, that is, from Īśvara — from the well-known [source] characterised by one&#x27;s own state of ignorance and its effects. In Brahmaloka, at the great dissolution — at the time of the great pralaya — it is withdrawn; at the end of that day it is produced again — because of the śruti: “All creatures go from Brahmaloka, day after day, to this Brahmaloka.” In Brahmaloka, in the fire of time, it becomes cooked. The food that has come becomes, in the sun, produced again at the beginning of the day and cooked — fully ripened through rain and so on in the auspicious āvasathya fire. As kravyād again, it is cooked by the gastric fire. Such is the teaching of the fourfold cooking. Again, eaten by creatures and cut up, this food — possessed of the fourfold refinements, divine and non-divine — is of the well-known form of boiled rice and so on. Stale [food], and likewise [food] that has been kept through the night — [the word] being an indication — food tainted by the two faults, one should not eat. Food of this kind, free from the fault of staleness and the like, the seeker of liberation should eat in the house: pure, unbegged — brought by disciples of their own accord, mixed with the offering to God, tulasī, holy water and so on — and not planned for, free of any resolve concerning God and the rest; rather, food gathered after the manner of the bee (mādhūkara). And the yati should beg food from no one. This alone is purity of food. When the mind is pure, in the mind arises vijñāna — right knowledge, knowledge of the truth. Knowledge depends on that purity —</p><p>of whatever kind is the knowledge that arises for a person upon purity of sattva, a fruit of that very kind he obtains — because of the śruti: “When the food is pure, the sattva is pure; when the sattva is pure, memory is firm; on the gaining of memory, [there is] the loosening of all the knots.” Thus the fitness for knowledge belongs only to one who eats pure food, not to another — this is the meaning. (1) Here ends the Twelfth Khaṇḍa.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>बारावा खण्ड. सातवे अनुशासन — समाधीची विधी. आहारशुद्धी — “ॐ. अन्न खरोखर नारायणापासून आले आहे; ब्रह्मलोकात, महासंवर्ताच्या वेळी, पुन्हा; आदित्यात, पुन्हा; क्रव्याद म्हणून पुन्हा; जाठराग्नीने तुकडे केलेले पुन्हा; [ते] शिळे [होते]. शुद्ध अन्न खावे, न मागता मिळालेले, संकल्प न केलेले; कोणाकडेही मागू नये. (1)” हे सातवे अनुशासन, आधी सांगितलेल्या निर्बीज ब्रह्मभावाच्या प्राप्तीचे साधन असलेल्या समाधीचे प्रकटन करण्यासाठी आरंभिले आहे. त्याचे अंतरंग साधन म्हणून आरंभी ते आहारशुद्धी शिकवते — “नारायणापासून” [या शब्दाने]. अन्न म्हणजे नारायणापासून, म्हणजे ईश्वरापासून आलेले — स्वतःच्या अविद्यादशेने व तिच्या कार्यांनी युक्त अशा प्रसिद्ध [मूला]पासून. ब्रह्मलोकात, महासंवर्ताच्या वेळी — महाप्रलयाच्या काळी — ते उपसंहृत होते; त्या दिवसाच्या अंती ते पुन्हा उत्पन्न होते — कारण श्रुती अशी आहे: “सर्व प्रजा ब्रह्मलोकातून रोज रोज या ब्रह्मलोकाला जातात.” ब्रह्मलोकात, कालाग्नीत, ते पक्क होते. आलेले अन्न आदित्यात, दिवसाच्या आरंभी पुन्हा उत्पन्न होऊन पक्क होते — कल्याण आवसथ्य अग्नीत पाऊस इत्यादींद्वारे परिपक्व झालेले. क्रव्याद म्हणून पुन्हा, ते जाठराग्नीने पक्क होते. असा हा चतुर्विध पाकाचा उपदेश आहे. पुन्हा, प्राण्यांनी खाल्लेले व तुकडे केलेले हे अन्न — दिव्य व अदिव्य अशा चतुर्विध संस्कारांनी युक्त — प्रसिद्ध अशा भात इत्यादी रूपाचे असते. शिळे [अन्न], आणि तसेच रात्रभर ठेवलेले — [हा शब्द] उपलक्षण असल्याने — दोन दोषांनी दूषित अन्न खाऊ नये. शिळेपणा इत्यादी दोषांपासून विरळ असे अशा प्रकारचे अन्न मुमुक्षूने घरी खावे: शुद्ध, न मागता मिळालेले — शिष्यांनी आपणहून आणलेले, भगवंताच्या नैवेद्याने, तुळशीने, तीर्थाने इत्यादींनी मिश्रित — आणि संकल्प न केलेले, ईश्वर इत्यादींविषयीच्या संकल्पापासून रहित; उलट, मधुकराप्रमाणे गोळा केलेले अन्न. आणि यतीने कोणाकडेही अन्न मागू नये. हीच आहारशुद्धी आहे. चित्त शुद्ध झाले असता, चित्तात विज्ञान — सम्यक् ज्ञान, तत्त्वज्ञान — उत्पन्न होते. ज्ञान त्या शुद्धीवर अवलंबून असते —</p><p>सत्त्वशुद्धी झाल्यावर एखाद्याला ज्या प्रकारचे ज्ञान उदयाला येते, त्याच प्रकारचे फळ तो मिळवतो — कारण श्रुती अशी आहे: “आहार शुद्ध असता सत्त्व शुद्ध होते; सत्त्व शुद्ध असता स्मृती ध्रुव होते; स्मृती लाभली असता सर्व ग्रंथींचा विप्रमोक्ष होतो.” अशाप्रकारे ज्ञानाचा अधिकार फक्त शुद्ध अन्न खाणाऱ्यालाच आहे, दुसऱ्याला नाही — असा अर्थ आहे. (1) इथे बारावा खण्ड संपतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ॐ</span>
+    <span class="word-iast">om</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable, sacred syllable</span><span class="bl-mr lang-mr">अव्यय, पवित्र अक्षर</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: ओं</span><span class="bl-mr lang-mr">या खण्डात: ओं</span></div>
+  <p class="word-meaning lang-en">Om, the sacred syllable</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ॐ, पवित्र प्रणव</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नारायणात्</span>
+    <span class="word-iast">nārāyaṇāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">abl. sg. m.</span><span class="bl-mr lang-mr">पंचमी एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: नारायणाद्वा</span><span class="bl-mr lang-mr">या खण्डात: नारायणाद्वा</span></div>
+  <p class="word-meaning lang-en">from Nārāyaṇa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नारायणापासून</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वा</span>
+    <span class="word-iast">vā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: नारायणाद्वा</span><span class="bl-mr lang-mr">या खण्डात: नारायणाद्वा</span></div>
+  <p class="word-meaning lang-en">indeed, verily (emphatic particle)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर (निश्चितार्थक अव्यय)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्नम्</span>
+    <span class="word-iast">annam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc./nom. sg. n.</span><span class="bl-mr lang-mr">द्वितीया/प्रथमा एकवचन नपुंसकलिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: अन्नमागतं</span><span class="bl-mr lang-mr">या खण्डात: अन्नमागतं</span></div>
+  <p class="word-meaning lang-en">food</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अन्न</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आगतम्</span>
+    <span class="word-iast">āgatam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. (ppp. of ā-√gam)</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी (भूतकालवाचक कर्मणि कृदंत ā-√gam चे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: अन्नमागतं</span><span class="bl-mr lang-mr">या खण्डात: अन्नमागतं</span></div>
+  <p class="word-meaning lang-en">come, arrived</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आलेले</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पक्वम्</span>
+    <span class="word-iast">pakvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. (ppp. of √pac)</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी (भूतकालवाचक कर्मणि कृदंत √pac चे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: पक्वं</span><span class="bl-mr lang-mr">या खण्डात: पक्वं</span></div>
+  <p class="word-meaning lang-en">cooked, ripened, digested</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पचलेले, शिजलेले</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्म</span>
+    <span class="word-iast">brahma</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (brahma-loka)</span><span class="bl-mr lang-mr">समास घटक (brahma-loka)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: ब्रह्मलोके</span><span class="bl-mr lang-mr">या खण्डात: ब्रह्मलोके</span></div>
+  <p class="word-meaning lang-en">Brahmā, the creator (in brahma-loka)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मा, सृष्टिकर्ता (ब्रह्मलोकात)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लोके</span>
+    <span class="word-iast">loke</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. sg. m.</span><span class="bl-mr lang-mr">सप्तमी एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: ब्रह्मलोके</span><span class="bl-mr lang-mr">या खण्डात: ब्रह्मलोके</span></div>
+  <p class="word-meaning lang-en">in the world</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोकात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महा</span>
+    <span class="word-iast">mahā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (mahā-saṃvartaka)</span><span class="bl-mr lang-mr">समास घटक (mahā-saṃvartaka)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: महासंवर्तके</span><span class="bl-mr lang-mr">या खण्डात: महासंवर्तके</span></div>
+  <p class="word-meaning lang-en">great</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महा-, मोठा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संवर्तके</span>
+    <span class="word-iast">saṃvartake</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. sg. m.</span><span class="bl-mr lang-mr">सप्तमी एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: महासंवर्तके</span><span class="bl-mr lang-mr">या खण्डात: महासंवर्तके</span></div>
+  <p class="word-meaning lang-en">in the (fire of) cosmic dissolution — the Vyākhyā: the kālāgni of the great dissolution in Brahmaloka</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महाप्रलयाच्या (अग्नीत) — व्याख्या: ब्रह्मलोकातील महाप्रलयाचा कालाग्नी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पुनः</span>
+    <span class="word-iast">punaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: पुनः</span><span class="bl-mr lang-mr">या खण्डात: पुनः</span></div>
+  <p class="word-meaning lang-en">again</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुन्हा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आदित्ये</span>
+    <span class="word-iast">āditye</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. sg. m.</span><span class="bl-mr lang-mr">सप्तमी एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: पक्वमादित्ये</span><span class="bl-mr lang-mr">या खण्डात: पक्वमादित्ये</span></div>
+  <p class="word-meaning lang-en">in the sun, in Āditya</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आदित्यात, सूर्यात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">क्रव्यादि</span>
+    <span class="word-iast">kravyādi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. sg. m. (kravyād, flesh-eating fire)</span><span class="bl-mr lang-mr">सप्तमी एकवचन पुल्लिंगी (kravyād, flesh-eating अग्नी)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: पक्वं क्रव्यादि</span><span class="bl-mr lang-mr">या खण्डात: पक्वं क्रव्यादि</span></div>
+  <p class="word-meaning lang-en">in the kravyād fire (the fire that consumes raw flesh) — the mūla is corrected to kravyādi on the Vyākhyā&#x27;s lemma and gloss, which take this cooking as by the gastric fire (jāṭhara)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>क्रव्याद अग्नीत (कच्चे मांस भक्षण करणारा अग्नी) — व्याख्येच्या प्रतिपद व टीकेवरून क्रव्यादि असे मूल दुरुस्त केले; टीका हे पचन जाठराग्नीने मानते</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जालकिल</span>
+    <span class="word-iast">jālakila</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound member (jālakila-klinna)</span><span class="bl-mr lang-mr">समास घटक (jālakila-klinna)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: जालकिलक्लिन्नं</span><span class="bl-mr lang-mr">या खण्डात: जालकिलक्लिन्नं</span></div>
+  <p class="word-meaning lang-en">the net of flames (jāla-kila) — read as one word by both witnesses; Aiyar split it as two words</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्वालांचे जाळे (जालकिल) — दोन्ही साक्षीदार एकच शब्द वाचतात; अय्यर यांनी दोन शब्द केले</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">क्लिन्नम्</span>
+    <span class="word-iast">klinnam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. (ppp. of √klid)</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी (भूतकालवाचक कर्मणि कृदंत √klid चे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: जालकिलक्लिन्नं</span><span class="bl-mr lang-mr">या खण्डात: जालकिलक्लिन्नं</span></div>
+  <p class="word-meaning lang-en">soaked, drenched</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भिजलेले, ओले झालेले</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पर्युषितम्</span>
+    <span class="word-iast">paryuṣitam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. (ppp. of pari-√vas)</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी (भूतकालवाचक कर्मणि कृदंत pari-√vas चे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: पर्युषितं</span><span class="bl-mr lang-mr">या खण्डात: पर्युषितं</span></div>
+  <p class="word-meaning lang-en">kept overnight, staled</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रात्रभर ठेवलेले, शिळे झालेले</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पूतम्</span>
+    <span class="word-iast">pūtam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. (ppp. of √pū)</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी (भूतकालवाचक कर्मणि कृदंत √pū चे)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: पूतमन्नम्</span><span class="bl-mr lang-mr">या खण्डात: पूतमन्नम्</span></div>
+  <p class="word-meaning lang-en">purified, pure</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पवित्र झालेले, शुद्ध</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अयाचितम्</span>
+    <span class="word-iast">ayācitam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. (a-yācita)</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी (a-yācita)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: अन्नमयाचितम्</span><span class="bl-mr lang-mr">या खण्डात: अन्नमयाचितम्</span></div>
+  <p class="word-meaning lang-en">unbegged, unsolicited — the Vyākhyā: brought unsought, as by disciples, or come of itself</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मागून न घेतलेले — व्याख्या: न मागता शिष्यांनी आणलेले किंवा आपोआप आलेले</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">असंक्लृप्तम्</span>
+    <span class="word-iast">asaṃklṛptam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. n. (a-saṃklṛpta)</span><span class="bl-mr lang-mr">प्रथमा एकवचन नपुंसकलिंगी (a-saṃklṛpta)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: असंक्लृप्तमश्नीयात्</span><span class="bl-mr lang-mr">या खण्डात: असंक्लृप्तमश्नीयात्</span></div>
+  <p class="word-meaning lang-en">not procured by one&#x27;s own contriving — the Vyākhyā: free of one&#x27;s own scheming, like alms gathered mādhūkara-style</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वतःच्या योजनेने न मिळवलेले — व्याख्या: स्वतःच्या कल्पनेशिवाय, माधूकर भिक्षेसारखे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अश्नीयात्</span>
+    <span class="word-iast">aśnīyāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, 3rd sg. opt. (√aś)</span><span class="bl-mr lang-mr">क्रियापद, तृतीय पुरुष एकवचन विध्यर्थ (√aś)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: अश्नीयान्न</span><span class="bl-mr lang-mr">या खण्डात: अश्नीयान्न</span></div>
+  <p class="word-meaning lang-en">one should eat</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खावे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: अश्नीयान्न</span><span class="bl-mr lang-mr">या खण्डात: अश्नीयान्न</span></div>
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही, न</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कंचन</span>
+    <span class="word-iast">kaṃcana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. m. (kim + cana)</span><span class="bl-mr lang-mr">द्वितीया एकवचन पुल्लिंगी (kim + cana)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: न कंचन</span><span class="bl-mr lang-mr">या खण्डात: न कंचन</span></div>
+  <p class="word-meaning lang-en">anyone, anything at all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणालाही, काहीही</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">याचेत</span>
+    <span class="word-iast">yāceta</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, 3rd sg. opt. Ātm. (√yāc)</span><span class="bl-mr lang-mr">क्रियापद, तृतीय पुरुष एकवचन विध्यर्थ आत्मनेपद (√yāc)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: याचेत</span><span class="bl-mr lang-mr">या खण्डात: याचेत</span></div>
+  <p class="word-meaning lang-en">one should beg, ask for</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मागावे, याचना करावी</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>This khaṇḍa opens the fifth adhyāya with the discipline that supports everything after it. The Vyākhyā frames it as the seventh anuśāsana, taught for samādhi — the direct means to the seedless Brahman of the earlier khaṇḍas — and begins with purity of food (āhāra-śuddhi) as its inner support. Food is traced back to Nārāyaṇa himself and followed through its cosmic cookings — in Brahmaloka&#x27;s fire of the great dissolution, in the sun, in the fires that consume flesh — until, soaked and even staled, it becomes pure. The rule for the seeker is exact: eat only food that comes unbegged and uncontrived, and beg from no one. The gloss closes with the Chāndogya chain it rests on: purity of food gives purity of being, purity of being gives firm memory, and firm memory loosens every knot — only one who eats pure food, it says, has the fitness for knowledge.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा खंड पाचव्या अध्यायाची सुरुवात, पुढील सर्व साधनेचा पाया असलेल्या शिस्तीने करतो. व्याख्या याला समाधीसाठी — आधीच्या खंडांतील निर्बीज ब्रह्मप्राप्तीचे थेट साधन म्हणून — शिकवलेले सातवे अनुशासन म्हणते आणि त्याची सुरुवात आहारशुद्धीने करते, कारण ती त्याचा अंतरंग आधार आहे. अन्नाचा मागोवा स्वतः नारायणापर्यंत घेतला जातो आणि त्याच्या वैश्विक पचनांचा पाठपुरावा केला जातो — ब्रह्मलोकातील महाप्रलयाच्या अग्नीत, सूर्यात, मांस भक्षण करणाऱ्या अग्नींत — आणि शेवटी, भिजलेले व शिळे झालेले असतानाही ते पवित्र होते. साधकासाठी नियम नेमका आहे: मागून न घेतलेले आणि स्वतःच्या योजनेने न मिळवलेले अन्नच खावे, कोणाकडेही मागू नये. टीका ती ज्या छांदोग्य-परंपरेवर उभी आहे तिने शेवट करते: आहारशुद्धीने सत्त्वशुद्धी, सत्त्वशुद्धीने ध्रुव स्मृती आणि ध्रुव स्मृतीने सर्व ग्रंथींचा मोक्ष — शुद्ध अन्न खाणाऱ्यालाच ज्ञानाचा अधिकार आहे, असे ती म्हणते.</p></div>
+
+
+<div class="recnote"><b><span class="bl-en lang-en">Textual note.</span><span class="bl-mr lang-mr">पाठविषयक टीप.</span></b> <span class="bl-en lang-en">The Vyākhyā’s lemma and gloss both read kravyādi (kravyādi punaḥ jāṭhareṇa pakvaṃ bhavati), with Wikisource; the mūla is corrected from the itx’s krabyādi. Aiyar construes jālakilaklinnaṃ as two words, “jwālakīla (the flaming kīla)”; both witnesses read it as one word. In this khaṇḍa’s Vyākhyā the edition’s own variant apparatus is quoted once: the mūla quotation retains the received apakvaṃ with the apparatus’s pakvaṃ bracketed beside it (brahmaloke kālāgnau apakvaṃ [pakvaṃ] bhavati); the apparatus is otherwise not reconstructed in this library. The edition’s one printed “(?)” doubt mark also stands in this khaṇḍa’s gloss, after prasiddhodanādirūpam, as received.</span><span class="bl-mr lang-mr">व्याख्येचे प्रतीक आणि टीका दोन्ही विकिस्रोताप्रमाणे kravyādi (kravyādi punaḥ jāṭhareṇa pakvaṃ bhavati) वाचतात; itx च्या krabyādi वरून मूल दुरुस्त केले आहे. अय्यर jālakilaklinnaṃ चे दोन शब्द करतात, "jwālakīla (ज्वालामय कील)"; दोन्ही साक्षीपाठ तो एक शब्द वाचतात. या खंडाच्या व्याख्येत आवृत्तीच्या स्वतःच्या पाठभेदटिपा एकदा उद्धृत आहेत: मूल-उद्धरणात परंपरागत apakvaṃ ठेवून त्याशेजारी टिपेतील pakvaṃ कंसात आहे (brahmaloke kālāgnau apakvaṃ [pakvaṃ] bhavati); इतर पाठटिपा या ग्रंथालयात पुनर्रचित केलेल्या नाहीत. आवृत्तीचे एकमेव छापील "(?)" शंकाचिन्हही याच खंडाच्या टीकेत prasiddhodanādirūpam नंतर, मिळाल्याप्रमाणे आहे.</span></div>
+
+<div class="pagenav"><a href="../adhyaya-04/khanda-11.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Khaṇḍa 11</span><span class="bl-mr lang-mr">खण्ड 11</span></div></a><a class="next" href="khanda-13.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Khaṇḍa 13</span><span class="bl-mr lang-mr">खण्ड 13</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ पूर्णमदः पूर्णमिदम् ॥</div>
+<div class="footer"><span class="bl-en lang-en">Subāla Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">सुबाल उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'subala-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
