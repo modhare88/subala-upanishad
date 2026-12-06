@@ -26,4 +26,13 @@
     a.addEventListener("play", function () { a.playbackRate = parseFloat(localStorage.getItem(KEY)) || 1; });
     wrap.appendChild(group); set(saved);
   });
+  /* Upanishads only: say that the recitation carries no Vedic accents. */
+  var first = document.querySelector(".verse-audio-wrap");
+  if (first && /-upanishad\//.test(location.pathname)) {
+    var note = document.createElement("div");
+    note.className = "verse-audio-note";
+    note.innerHTML = '<div class="lang-en">This recitation does not include Vedic accents (svaras); it is not traditional Vedic p\u0101\u1e6dha.</div>' +
+      '<div class="lang-mr" lang="mr">या पठणात वैदिक स्वर (उदात्त–अनुदात्त) नाहीत; हा पारंपरिक वैदिक पाठ नाही.</div>';
+    first.parentNode.insertBefore(note, first.nextSibling);
+  }
 })();

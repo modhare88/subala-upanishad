@@ -7,3 +7,5 @@
 .verse-speed button:hover{color:var(--accent)}
 .verse-speed button.on{background:var(--card);color:var(--accent);font-weight:bold;box-shadow:0 1px 3px rgba(0,0,0,.12)}
 .verse-speed button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.verse-audio-note{text-align:center;font-size:.76rem;line-height:1.5;color:var(--muted);margin:.1rem 0 .6rem}
+.verse-audio-note .lang-mr{margin-top:0}
